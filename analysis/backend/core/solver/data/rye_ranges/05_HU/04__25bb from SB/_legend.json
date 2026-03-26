@@ -1,0 +1,10 @@
+{
+  "color_legend": {
+    "red": "limp/call vs raise (<3.5x)14% (188 combos)",
+    "blue": "limp/jam vs raise3% (42 combos)",
+    "lime": "Openraise/call vs <3x 3 bet, Fold to shove15% (195 combos)",
+    "pink": "Openraise/call vs reshove17% (228 combos)",
+    "light-green": "Openraise/fold25% (330 combos)",
+    "deep-purple": "limp/fold25% (330 combos)"
+  }
+}

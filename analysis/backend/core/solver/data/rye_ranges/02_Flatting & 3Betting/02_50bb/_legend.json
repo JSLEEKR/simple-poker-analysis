@@ -1,0 +1,10 @@
+{
+  "color_legend": {
+    "green": "Call51% (672 combos)",
+    "red": "3B / Call 4B4% (56 combos)",
+    "blue": "3B / Fold16% (210 combos)",
+    "brown": "3B / Call 4B or Jam3% (34 combos)",
+    "pink": "Call vs 2.5x9% (114 combos)",
+    "light-green": "Call 2x13% (168 combos)"
+  }
+}

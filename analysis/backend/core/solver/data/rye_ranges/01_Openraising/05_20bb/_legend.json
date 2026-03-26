@@ -1,0 +1,11 @@
+{
+  "color_legend": {
+    "green": "Openraise + call vs all in/All in vs 3bet10% (128 combos)",
+    "blue": "Limp / Fold22% (292 combos)",
+    "lime": "Raise / Fold vs 3B18% (240 combos)",
+    "brown": "Limp/call only vs <3x5% (72 combos)",
+    "grey": "limp/call13% (176 combos)",
+    "purple": "All in13% (172 combos)",
+    "pink": "limp/all in3% (42 combos)"
+  }
+}

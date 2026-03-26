@@ -1,0 +1,10 @@
+{
+  "color_legend": {
+    "green": "30bb10% (126 combos)",
+    "amber": "25bb3% (40 combos)",
+    "red": "3B/Call3% (40 combos)",
+    "blue": "20bb10% (128 combos)",
+    "lime": "15bb4% (48 combos)",
+    "grey": "3B Call / Jam < 30bb1% (16 combos)"
+  }
+}

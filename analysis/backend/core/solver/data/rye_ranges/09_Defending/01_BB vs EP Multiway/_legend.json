@@ -1,0 +1,14 @@
+{
+  "color_legend": {
+    "green": "Call47% (624 combos)",
+    "amber": "3B Fold / Jam < 35bb1% (12 combos)",
+    "red": "3B Value1% (12 combos)",
+    "blue": "Jam < 35bb",
+    "lime": "Jam < 30bb2% (22 combos)",
+    "cyan": "Jam < 25bb2% (20 combos)",
+    "brown": "Jam < 20bb5% (62 combos)",
+    "grey": "Flat / Jam < 35bb1% (10 combos)",
+    "teal": "3B Value / Jam < 35bb2% (22 combos)",
+    "indigo": "3B Value / Jam <25bb0% (6 combos)"
+  }
+}

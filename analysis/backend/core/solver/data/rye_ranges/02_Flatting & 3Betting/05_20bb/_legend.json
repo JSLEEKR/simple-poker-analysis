@@ -1,0 +1,9 @@
+{
+  "color_legend": {
+    "green": "Call51% (680 combos)",
+    "red": "3bet/broke2% (24 combos)",
+    "blue": "3bet/fold5% (60 combos)",
+    "brown": "Jam14% (180 combos)",
+    "light-green": "Call 2x10% (136 combos)"
+  }
+}

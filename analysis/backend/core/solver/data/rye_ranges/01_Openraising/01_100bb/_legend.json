@@ -1,0 +1,12 @@
+{
+  "color_legend": {
+    "green": "Raise/4bet or call3% (40 combos)",
+    "blue": "Limp/reraise to 12bb and fold3% (46 combos)",
+    "lime": "Raise/Fold 17% (232 combos)",
+    "cyan": "raise/4bet bluff5% (60 combos)",
+    "grey": "limp/call17% (232 combos)",
+    "teal": "limp/fold30% (400 combos)",
+    "purple": "Raise/Call vs 3bet9% (120 combos)",
+    "pink": "Limp/reraise call1% (16 combos)"
+  }
+}

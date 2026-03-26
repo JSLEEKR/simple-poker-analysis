@@ -1,0 +1,10 @@
+{
+  "color_legend": {
+    "red": "limp/call vs 3.5x raise21% (284 combos)",
+    "teal": "Openraise/call 3x 3bet21% (281 combos)",
+    "pink": "OPENRaise/call reshove + 4bet all in (non AI 4bet with JJ+)6% (80 combos)",
+    "light-green": "Openraise/fold18% (236 combos)",
+    "orange": "Openraise/4bet all in3% (41 combos)",
+    "deep-purple": "limp/fold29% (390 combos)"
+  }
+}

@@ -1,0 +1,3137 @@
+{
+  "metadata": {
+    "source": "Raise Your Edge Range Viewer",
+    "url": "https://crushwithus-70cb5.firebaseapp.com/rangeview.html#-LPYVOsqit99NESAuMx-",
+    "extracted_at": "2026-02-25T11:09:08.357Z"
+  },
+  "tree": [
+    {
+      "type": "group",
+      "name": "Openraising",
+      "children": [
+        {
+          "name": "100bb",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 155,
+              "combo_count": 1158,
+              "range_pct": "87.3%",
+              "has_notes": true
+            },
+            {
+              "name": "BU",
+              "file": "02_BU.json",
+              "hand_count": 106,
+              "combo_count": 698,
+              "range_pct": "52.6%"
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 84,
+              "combo_count": 538,
+              "range_pct": "40.6%"
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 63,
+              "combo_count": 366,
+              "range_pct": "27.6%"
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 51,
+              "combo_count": 294,
+              "range_pct": "22.2%"
+            },
+            {
+              "name": "UTG+2",
+              "file": "06_UTG+2.json",
+              "hand_count": 43,
+              "combo_count": 244,
+              "range_pct": "18.4%"
+            },
+            {
+              "name": "UTG+1",
+              "file": "07_UTG+1.json",
+              "hand_count": 38,
+              "combo_count": 206,
+              "range_pct": "15.5%"
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 34,
+              "combo_count": 188,
+              "range_pct": "14.2%"
+            }
+          ],
+          "color_legend": {
+            "green": "Raise/4bet or call3% (40 combos)",
+            "blue": "Limp/reraise to 12bb and fold3% (46 combos)",
+            "lime": "Raise/Fold 17% (232 combos)",
+            "cyan": "raise/4bet bluff5% (60 combos)",
+            "grey": "limp/call17% (232 combos)",
+            "teal": "limp/fold30% (400 combos)",
+            "purple": "Raise/Call vs 3bet9% (120 combos)",
+            "pink": "Limp/reraise call1% (16 combos)"
+          }
+        },
+        {
+          "name": "60bb",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 153,
+              "combo_count": 1134,
+              "range_pct": "85.5%",
+              "has_notes": true
+            },
+            {
+              "name": "BU",
+              "file": "02_BU.json",
+              "hand_count": 104,
+              "combo_count": 674,
+              "range_pct": "50.8%"
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 79,
+              "combo_count": 486,
+              "range_pct": "36.7%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 62,
+              "combo_count": 370,
+              "range_pct": "27.9%",
+              "has_notes": true
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 52,
+              "combo_count": 298,
+              "range_pct": "22.5%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+2",
+              "file": "06_UTG+2.json",
+              "hand_count": 44,
+              "combo_count": 246,
+              "range_pct": "18.6%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+1",
+              "file": "07_UTG+1.json",
+              "hand_count": 40,
+              "combo_count": 222,
+              "range_pct": "16.7%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 39,
+              "combo_count": 216,
+              "range_pct": "16.3%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "Raise/4bet or call3% (36 combos)",
+            "amber": "limp/3bet + ALL in1% (14 combos)",
+            "red": "limp3bet/bluff7% (96 combos)",
+            "lime": "Raise/Fold 23% (300 combos)",
+            "grey": "Limp/Call vs <3.5x 20% (270 combos)",
+            "teal": "Limp/fold vs 3.5x22% (288 combos)",
+            "purple": "Raise/Call vs 3bet13% (170 combos)"
+          }
+        },
+        {
+          "name": "40bb",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 148,
+              "combo_count": 1074,
+              "range_pct": "81.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BU",
+              "file": "02_BU.json",
+              "hand_count": 101,
+              "combo_count": 662,
+              "range_pct": "49.9%",
+              "has_notes": true
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 79,
+              "combo_count": 502,
+              "range_pct": "37.9%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 64,
+              "combo_count": 378,
+              "range_pct": "28.5%",
+              "has_notes": true
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 53,
+              "combo_count": 308,
+              "range_pct": "23.2%"
+            },
+            {
+              "name": "UTG+2",
+              "file": "06_UTG+2.json",
+              "hand_count": 46,
+              "combo_count": 270,
+              "range_pct": "20.4%"
+            },
+            {
+              "name": "UTG+1",
+              "file": "07_UTG+1.json",
+              "hand_count": 40,
+              "combo_count": 228,
+              "range_pct": "17.2%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 37,
+              "combo_count": 214,
+              "range_pct": "16.1%"
+            }
+          ],
+          "color_legend": {
+            "green": "Raise / Call or Jam vs 3B5% (62 combos)",
+            "lime": "Raise / Fold vs 3B27% (352 combos)",
+            "grey": "limp/call 12% (164 combos)",
+            "teal": "limp/fold22% (296 combos)",
+            "indigo": "Raise / Call 3B11% (140 combos)",
+            "pink": "Limp / Jam5% (60 combos)"
+          }
+        },
+        {
+          "name": "30bb",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 152,
+              "combo_count": 1122,
+              "range_pct": "84.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BU",
+              "file": "02_BU.json",
+              "hand_count": 99,
+              "combo_count": 638,
+              "range_pct": "48.1%"
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 75,
+              "combo_count": 468,
+              "range_pct": "35.3%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 57,
+              "combo_count": 346,
+              "range_pct": "26.1%",
+              "has_notes": true
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 50,
+              "combo_count": 300,
+              "range_pct": "22.6%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+2",
+              "file": "06_UTG+2.json",
+              "hand_count": 44,
+              "combo_count": 260,
+              "range_pct": "19.6%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+1",
+              "file": "07_UTG+1.json",
+              "hand_count": 39,
+              "combo_count": 230,
+              "range_pct": "17.3%"
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 37,
+              "combo_count": 214,
+              "range_pct": "16.1%"
+            }
+          ],
+          "color_legend": {
+            "green": "Raise / Jam or Call5% (72 combos)",
+            "lime": "Raise / Fold vs 3B17% (228 combos)",
+            "grey": "limp/call20% (260 combos)",
+            "teal": "limp/fold25% (328 combos)",
+            "indigo": "Raise / Call 3B11% (140 combos)",
+            "pink": "limp/all in7% (94 combos)"
+          }
+        },
+        {
+          "name": "20bb",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 152,
+              "combo_count": 1122,
+              "range_pct": "84.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BU",
+              "file": "02_BU.json",
+              "hand_count": 82,
+              "combo_count": 538,
+              "range_pct": "40.6%",
+              "has_notes": true
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 68,
+              "combo_count": 456,
+              "range_pct": "34.4%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 55,
+              "combo_count": 344,
+              "range_pct": "25.9%",
+              "has_notes": true
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 46,
+              "combo_count": 284,
+              "range_pct": "21.4%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+2",
+              "file": "06_UTG+2.json",
+              "hand_count": 41,
+              "combo_count": 254,
+              "range_pct": "19.2%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+1",
+              "file": "07_UTG+1.json",
+              "hand_count": 36,
+              "combo_count": 208,
+              "range_pct": "15.7%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 34,
+              "combo_count": 200,
+              "range_pct": "15.1%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "Openraise + call vs all in/All in vs 3bet10% (128 combos)",
+            "blue": "Limp / Fold22% (292 combos)",
+            "lime": "Raise / Fold vs 3B18% (240 combos)",
+            "brown": "Limp/call only vs <3x5% (72 combos)",
+            "grey": "limp/call13% (176 combos)",
+            "purple": "All in13% (172 combos)",
+            "pink": "limp/all in3% (42 combos)"
+          }
+        },
+        {
+          "name": "15bb - Push",
+          "positions": [
+            {
+              "name": "SB* Beginner",
+              "file": "01_SB_ Beginner.json",
+              "hand_count": 136,
+              "combo_count": 954,
+              "range_pct": "71.9%"
+            },
+            {
+              "name": "BU* Beginner",
+              "file": "02_BU_ Beginner.json",
+              "hand_count": 77,
+              "combo_count": 510,
+              "range_pct": "38.5%"
+            },
+            {
+              "name": "CO* Beginner",
+              "file": "03_CO_ Beginner.json",
+              "hand_count": 63,
+              "combo_count": 422,
+              "range_pct": "31.8%"
+            },
+            {
+              "name": "HJ* Beginner",
+              "file": "04_HJ_ Beginner.json",
+              "hand_count": 56,
+              "combo_count": 354,
+              "range_pct": "26.7%"
+            },
+            {
+              "name": "MP* Beginner",
+              "file": "05_MP_ Beginner.json",
+              "hand_count": 42,
+              "combo_count": 258,
+              "range_pct": "19.5%"
+            },
+            {
+              "name": "UTG+2* Beginner",
+              "file": "06_UTG+2_ Beginner.json",
+              "hand_count": 35,
+              "combo_count": 204,
+              "range_pct": "15.4%"
+            },
+            {
+              "name": "UTG+1* Beginner",
+              "file": "07_UTG+1_ Beginner.json",
+              "hand_count": 32,
+              "combo_count": 192,
+              "range_pct": "14.5%"
+            },
+            {
+              "name": "SB",
+              "file": "08_SB.json",
+              "hand_count": 152,
+              "combo_count": 1122,
+              "range_pct": "84.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BU",
+              "file": "09_BU.json",
+              "hand_count": 95,
+              "combo_count": 646,
+              "range_pct": "48.7%",
+              "has_notes": true
+            },
+            {
+              "name": "CO",
+              "file": "10_CO.json",
+              "hand_count": 69,
+              "combo_count": 470,
+              "range_pct": "35.4%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "11_HJ.json",
+              "hand_count": 52,
+              "combo_count": 326,
+              "range_pct": "24.6%"
+            },
+            {
+              "name": "MP",
+              "file": "12_MP.json",
+              "hand_count": 43,
+              "combo_count": 262,
+              "range_pct": "19.8%"
+            },
+            {
+              "name": "UTG+2",
+              "file": "13_UTG+2.json",
+              "hand_count": 37,
+              "combo_count": 220,
+              "range_pct": "16.6%"
+            },
+            {
+              "name": "UTG+1",
+              "file": "14_UTG+1.json",
+              "hand_count": 33,
+              "combo_count": 204,
+              "range_pct": "15.4%"
+            },
+            {
+              "name": "UTG",
+              "file": "15_UTG.json",
+              "hand_count": 31,
+              "combo_count": 188,
+              "range_pct": "14.2%"
+            }
+          ],
+          "color_legend": {
+            "green": "Push44% (590 combos)",
+            "lime": "limp/fold27% (364 combos)"
+          }
+        },
+        {
+          "name": "10bb - Push",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 118,
+              "combo_count": 826,
+              "range_pct": "62.3%"
+            },
+            {
+              "name": "BTN",
+              "file": "02_BTN.json",
+              "hand_count": 82,
+              "combo_count": 538,
+              "range_pct": "40.6%"
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 66,
+              "combo_count": 442,
+              "range_pct": "33.3%"
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 58,
+              "combo_count": 378,
+              "range_pct": "28.5%"
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 44,
+              "combo_count": 266,
+              "range_pct": "20.1%"
+            },
+            {
+              "name": "UTG2",
+              "file": "06_UTG2.json",
+              "hand_count": 37,
+              "combo_count": 220,
+              "range_pct": "16.6%"
+            },
+            {
+              "name": "UTG1",
+              "file": "07_UTG1.json",
+              "hand_count": 32,
+              "combo_count": 198,
+              "range_pct": "14.9%"
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 28,
+              "combo_count": 172,
+              "range_pct": "13.0%"
+            }
+          ],
+          "color_legend": {
+            "green": "Jam61% (812 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Flatting & 3Betting",
+      "children": [
+        {
+          "name": "100bb",
+          "positions": [
+            {
+              "name": "BB vs SB",
+              "file": "01_BB vs SB.json",
+              "hand_count": 145,
+              "combo_count": 1038,
+              "range_pct": "78.3%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU",
+              "file": "02_BB vs BU.json",
+              "hand_count": 141,
+              "combo_count": 990,
+              "range_pct": "74.7%"
+            },
+            {
+              "name": "BB vs CO",
+              "file": "03_BB vs CO.json",
+              "hand_count": 139,
+              "combo_count": 966,
+              "range_pct": "72.9%"
+            },
+            {
+              "name": "BB vs HJ",
+              "file": "04_BB vs HJ.json",
+              "hand_count": 129,
+              "combo_count": 846,
+              "range_pct": "63.8%"
+            },
+            {
+              "name": "BB vs MP",
+              "file": "05_BB vs MP.json",
+              "hand_count": 120,
+              "combo_count": 738,
+              "range_pct": "55.7%"
+            },
+            {
+              "name": "BB vs UTG+2",
+              "file": "06_BB vs UTG+2.json",
+              "hand_count": 112,
+              "combo_count": 674,
+              "range_pct": "50.8%"
+            },
+            {
+              "name": "BB vs UTG",
+              "file": "07_BB vs UTG.json",
+              "hand_count": 94,
+              "combo_count": 530,
+              "range_pct": "40.0%"
+            },
+            {
+              "name": "SB vs BU",
+              "file": "08_SB vs BU.json",
+              "hand_count": 63,
+              "combo_count": 390,
+              "range_pct": "29.4%"
+            },
+            {
+              "name": "SB vs CO",
+              "file": "09_SB vs CO.json",
+              "hand_count": 59,
+              "combo_count": 350,
+              "range_pct": "26.4%"
+            },
+            {
+              "name": "SB vs HJ",
+              "file": "10_SB vs HJ.json",
+              "hand_count": 52,
+              "combo_count": 290,
+              "range_pct": "21.9%"
+            },
+            {
+              "name": "SB vs MP",
+              "file": "11_SB vs MP.json",
+              "hand_count": 52,
+              "combo_count": 282,
+              "range_pct": "21.3%"
+            },
+            {
+              "name": "SB vs UTG+2",
+              "file": "12_SB vs UTG+2.json",
+              "hand_count": 46,
+              "combo_count": 242,
+              "range_pct": "18.3%"
+            },
+            {
+              "name": "SB vs UTG",
+              "file": "13_SB vs UTG.json",
+              "hand_count": 45,
+              "combo_count": 238,
+              "range_pct": "17.9%"
+            },
+            {
+              "name": "BU vs CO",
+              "file": "14_BU vs CO.json",
+              "hand_count": 65,
+              "combo_count": 382,
+              "range_pct": "28.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs HJ",
+              "file": "15_BU vs HJ.json",
+              "hand_count": 59,
+              "combo_count": 318,
+              "range_pct": "24.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs MP",
+              "file": "16_BU vs MP.json",
+              "hand_count": 59,
+              "combo_count": 310,
+              "range_pct": "23.4%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs UTG+2",
+              "file": "17_BU vs UTG+2.json",
+              "hand_count": 56,
+              "combo_count": 290,
+              "range_pct": "21.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs UTG",
+              "file": "18_BU vs UTG.json",
+              "hand_count": 58,
+              "combo_count": 298,
+              "range_pct": "22.5%"
+            },
+            {
+              "name": "CO vs HJ",
+              "file": "19_CO vs HJ.json",
+              "hand_count": 45,
+              "combo_count": 246,
+              "range_pct": "18.6%",
+              "has_notes": true
+            },
+            {
+              "name": "CO vs MP",
+              "file": "20_CO vs MP.json",
+              "hand_count": 43,
+              "combo_count": 230,
+              "range_pct": "17.3%",
+              "has_notes": true
+            },
+            {
+              "name": "CO vs UTG+2",
+              "file": "21_CO vs UTG+2.json",
+              "hand_count": 40,
+              "combo_count": 218,
+              "range_pct": "16.4%",
+              "has_notes": true
+            },
+            {
+              "name": "CO vs UTG",
+              "file": "22_CO vs UTG.json",
+              "hand_count": 41,
+              "combo_count": 222,
+              "range_pct": "16.7%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs MP",
+              "file": "23_HJ vs MP.json",
+              "hand_count": 32,
+              "combo_count": 182,
+              "range_pct": "13.7%"
+            },
+            {
+              "name": "HJ vs UTG+2",
+              "file": "24_HJ vs UTG+2.json",
+              "hand_count": 29,
+              "combo_count": 164,
+              "range_pct": "12.4%"
+            },
+            {
+              "name": "HJ vs UTG",
+              "file": "25_HJ vs UTG.json",
+              "hand_count": 28,
+              "combo_count": 160,
+              "range_pct": "12.1%"
+            },
+            {
+              "name": "MP vs UTG+2",
+              "file": "26_MP vs UTG+2.json",
+              "hand_count": 24,
+              "combo_count": 140,
+              "range_pct": "10.6%"
+            },
+            {
+              "name": "MP vs UTG",
+              "file": "27_MP vs UTG.json",
+              "hand_count": 22,
+              "combo_count": 122,
+              "range_pct": "9.2%"
+            },
+            {
+              "name": "UTG+2 vs UTG",
+              "file": "28_UTG+2 vs UTG.json",
+              "hand_count": 18,
+              "combo_count": 104,
+              "range_pct": "7.8%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call65% (857 combos)",
+            "red": "3B / Call 4B5% (60 combos)",
+            "blue": "3B / Fold7% (89 combos)",
+            "brown": "3B / Call 4B or Jam3% (40 combos)"
+          }
+        },
+        {
+          "name": "50bb",
+          "positions": [
+            {
+              "name": "BB vs SB",
+              "file": "01_BB vs SB.json",
+              "hand_count": 163,
+              "combo_count": 1254,
+              "range_pct": "94.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU",
+              "file": "02_BB vs BU.json",
+              "hand_count": 150,
+              "combo_count": 1098,
+              "range_pct": "82.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs CO",
+              "file": "03_BB vs CO.json",
+              "hand_count": 140,
+              "combo_count": 978,
+              "range_pct": "73.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs HJ",
+              "file": "04_BB vs HJ.json",
+              "hand_count": 134,
+              "combo_count": 906,
+              "range_pct": "68.3%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP",
+              "file": "05_BB vs MP.json",
+              "hand_count": 128,
+              "combo_count": 834,
+              "range_pct": "62.9%"
+            },
+            {
+              "name": "BB vs UTG+1",
+              "file": "06_BB vs UTG+1.json",
+              "hand_count": 126,
+              "combo_count": 810,
+              "range_pct": "61.1%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs BU",
+              "file": "07_SB vs BU.json",
+              "hand_count": 70,
+              "combo_count": 450,
+              "range_pct": "33.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs CO",
+              "file": "08_SB vs CO.json",
+              "hand_count": 63,
+              "combo_count": 374,
+              "range_pct": "28.2%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs MP",
+              "file": "09_SB vs MP.json",
+              "hand_count": 50,
+              "combo_count": 274,
+              "range_pct": "20.7%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs UTG",
+              "file": "10_SB vs UTG.json",
+              "hand_count": 47,
+              "combo_count": 246,
+              "range_pct": "18.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs CO",
+              "file": "11_BU vs CO.json",
+              "hand_count": 70,
+              "combo_count": 410,
+              "range_pct": "30.9%"
+            },
+            {
+              "name": "BU vs MP",
+              "file": "12_BU vs MP.json",
+              "hand_count": 59,
+              "combo_count": 318,
+              "range_pct": "24.0%"
+            },
+            {
+              "name": "BU vs UTG",
+              "file": "13_BU vs UTG.json",
+              "hand_count": 58,
+              "combo_count": 306,
+              "range_pct": "23.1%"
+            },
+            {
+              "name": "HJ vs MP",
+              "file": "14_HJ vs MP.json",
+              "hand_count": 31,
+              "combo_count": 176,
+              "range_pct": "13.3%"
+            },
+            {
+              "name": "CO vs MP",
+              "file": "15_CO vs MP.json",
+              "hand_count": 47,
+              "combo_count": 254,
+              "range_pct": "19.2%"
+            },
+            {
+              "name": "CO vs UTG",
+              "file": "16_CO vs UTG.json",
+              "hand_count": 45,
+              "combo_count": 246,
+              "range_pct": "18.6%"
+            },
+            {
+              "name": "MP vs UTG",
+              "file": "17_MP vs UTG.json",
+              "hand_count": 22,
+              "combo_count": 124,
+              "range_pct": "9.4%"
+            },
+            {
+              "name": "UTG+1 vs UTG",
+              "file": "18_UTG+1 vs UTG.json",
+              "hand_count": 17,
+              "combo_count": 100,
+              "range_pct": "7.5%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call51% (672 combos)",
+            "red": "3B / Call 4B4% (56 combos)",
+            "blue": "3B / Fold16% (210 combos)",
+            "brown": "3B / Call 4B or Jam3% (34 combos)",
+            "pink": "Call vs 2.5x9% (114 combos)",
+            "light-green": "Call 2x13% (168 combos)"
+          }
+        },
+        {
+          "name": "40bb",
+          "positions": [
+            {
+              "name": "BB vs SB",
+              "file": "01_BB vs SB.json",
+              "hand_count": 162,
+              "combo_count": 1242,
+              "range_pct": "93.7%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU",
+              "file": "02_BB vs BU.json",
+              "hand_count": 148,
+              "combo_count": 1074,
+              "range_pct": "81.0%"
+            },
+            {
+              "name": "BB vs CO",
+              "file": "03_BB vs CO.json",
+              "hand_count": 139,
+              "combo_count": 966,
+              "range_pct": "72.9%"
+            },
+            {
+              "name": "BB vs MP",
+              "file": "04_BB vs MP.json",
+              "hand_count": 126,
+              "combo_count": 810,
+              "range_pct": "61.1%"
+            },
+            {
+              "name": "BB vs UTG",
+              "file": "05_BB vs UTG.json",
+              "hand_count": 121,
+              "combo_count": 750,
+              "range_pct": "56.6%"
+            },
+            {
+              "name": "SB vs BU",
+              "file": "06_SB vs BU.json",
+              "hand_count": 65,
+              "combo_count": 422,
+              "range_pct": "31.8%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs CO",
+              "file": "07_SB vs CO.json",
+              "hand_count": 64,
+              "combo_count": 410,
+              "range_pct": "30.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs MP",
+              "file": "08_SB vs MP.json",
+              "hand_count": 49,
+              "combo_count": 270,
+              "range_pct": "20.4%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs UTG",
+              "file": "09_SB vs UTG.json",
+              "hand_count": 47,
+              "combo_count": 262,
+              "range_pct": "19.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs CO",
+              "file": "10_BU vs CO.json",
+              "hand_count": 67,
+              "combo_count": 422,
+              "range_pct": "31.8%"
+            },
+            {
+              "name": "BU vs MP",
+              "file": "11_BU vs MP.json",
+              "hand_count": 58,
+              "combo_count": 322,
+              "range_pct": "24.3%"
+            },
+            {
+              "name": "CO vs MP",
+              "file": "12_CO vs MP.json",
+              "hand_count": 48,
+              "combo_count": 266,
+              "range_pct": "20.1%"
+            },
+            {
+              "name": "HJ vs MP",
+              "file": "13_HJ vs MP.json",
+              "hand_count": 30,
+              "combo_count": 176,
+              "range_pct": "13.3%"
+            },
+            {
+              "name": "BU vs UTG",
+              "file": "14_BU vs UTG.json",
+              "hand_count": 61,
+              "combo_count": 334,
+              "range_pct": "25.2%"
+            },
+            {
+              "name": "CO vs UTG",
+              "file": "15_CO vs UTG.json",
+              "hand_count": 46,
+              "combo_count": 258,
+              "range_pct": "19.5%"
+            },
+            {
+              "name": "HJ vs UTG",
+              "file": "16_HJ vs UTG.json",
+              "hand_count": 27,
+              "combo_count": 154,
+              "range_pct": "11.6%"
+            },
+            {
+              "name": "MP vs UTG",
+              "file": "17_MP vs UTG.json",
+              "hand_count": 22,
+              "combo_count": 130,
+              "range_pct": "9.8%"
+            },
+            {
+              "name": "UTG+1 vs UTG",
+              "file": "18_UTG+1 vs UTG.json",
+              "hand_count": 17,
+              "combo_count": 100,
+              "range_pct": "7.5%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call67% (894 combos)",
+            "red": "3B / Call 4B2% (28 combos)",
+            "blue": "3B / Fold9% (114 combos)",
+            "brown": "3B / Call 4B or Jam6% (74 combos)",
+            "light-green": "Call 2x10% (132 combos)"
+          }
+        },
+        {
+          "name": "30bb",
+          "positions": [
+            {
+              "name": "BB vs SB",
+              "file": "01_BB vs SB.json",
+              "hand_count": 148,
+              "combo_count": 1074,
+              "range_pct": "81.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU",
+              "file": "02_BB vs BU.json",
+              "hand_count": 147,
+              "combo_count": 1062,
+              "range_pct": "80.1%"
+            },
+            {
+              "name": "BB vs CO",
+              "file": "03_BB vs CO.json",
+              "hand_count": 140,
+              "combo_count": 978,
+              "range_pct": "73.8%"
+            },
+            {
+              "name": "BB vs HJ",
+              "file": "04_BB vs HJ.json",
+              "hand_count": 136,
+              "combo_count": 930,
+              "range_pct": "70.1%"
+            },
+            {
+              "name": "BB vs MP",
+              "file": "05_BB vs MP.json",
+              "hand_count": 129,
+              "combo_count": 846,
+              "range_pct": "63.8%"
+            },
+            {
+              "name": "BB vs UTG",
+              "file": "06_BB vs UTG.json",
+              "hand_count": 126,
+              "combo_count": 810,
+              "range_pct": "61.1%"
+            },
+            {
+              "name": "SB vs BU",
+              "file": "07_SB vs BU.json",
+              "hand_count": 65,
+              "combo_count": 438,
+              "range_pct": "33.0%"
+            },
+            {
+              "name": "SB vs CO",
+              "file": "08_SB vs CO.json",
+              "hand_count": 58,
+              "combo_count": 354,
+              "range_pct": "26.7%"
+            },
+            {
+              "name": "SB vs MP",
+              "file": "09_SB vs MP.json",
+              "hand_count": 44,
+              "combo_count": 250,
+              "range_pct": "18.9%"
+            },
+            {
+              "name": "SB vs UTG",
+              "file": "10_SB vs UTG.json",
+              "hand_count": 41,
+              "combo_count": 222,
+              "range_pct": "16.7%"
+            },
+            {
+              "name": "BU vs CO",
+              "file": "11_BU vs CO.json",
+              "hand_count": 62,
+              "combo_count": 402,
+              "range_pct": "30.3%"
+            },
+            {
+              "name": "BU vs MP",
+              "file": "12_BU vs MP.json",
+              "hand_count": 53,
+              "combo_count": 302,
+              "range_pct": "22.8%"
+            },
+            {
+              "name": "CO vs HJ",
+              "file": "13_CO vs HJ.json",
+              "hand_count": 46,
+              "combo_count": 272,
+              "range_pct": "20.5%"
+            },
+            {
+              "name": "CO vs MP",
+              "file": "14_CO vs MP.json",
+              "hand_count": 37,
+              "combo_count": 206,
+              "range_pct": "15.5%"
+            },
+            {
+              "name": "CO vs UTG",
+              "file": "15_CO vs UTG.json",
+              "hand_count": 32,
+              "combo_count": 184,
+              "range_pct": "13.9%"
+            },
+            {
+              "name": "BU vs UTG",
+              "file": "16_BU vs UTG.json",
+              "hand_count": 53,
+              "combo_count": 286,
+              "range_pct": "21.6%"
+            },
+            {
+              "name": "MP vs UTG 3B only",
+              "file": "17_MP vs UTG 3B only.json",
+              "hand_count": 24,
+              "combo_count": 144,
+              "range_pct": "10.9%"
+            },
+            {
+              "name": "MP vs UTG",
+              "file": "18_MP vs UTG.json",
+              "hand_count": 22,
+              "combo_count": 136,
+              "range_pct": "10.3%"
+            },
+            {
+              "name": "UTG+1 vs UTG 3B only",
+              "file": "19_UTG+1 vs UTG 3B only.json",
+              "hand_count": 18,
+              "combo_count": 110,
+              "range_pct": "8.3%"
+            },
+            {
+              "name": "UTG+1 vs UTG",
+              "file": "20_UTG+1 vs UTG.json",
+              "hand_count": 16,
+              "combo_count": 94,
+              "range_pct": "7.1%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call55% (724 combos)",
+            "red": "3B / Broke6% (76 combos)",
+            "blue": "3B / Fold6% (84 combos)",
+            "lime": "Jam5% (66 combos)",
+            "light-green": "Call 2.5x7% (94 combos)"
+          }
+        },
+        {
+          "name": "20bb",
+          "positions": [
+            {
+              "name": "BB vs SB",
+              "file": "01_BB vs SB.json",
+              "hand_count": 151,
+              "combo_count": 1110,
+              "range_pct": "83.7%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU",
+              "file": "02_BB vs BU.json",
+              "hand_count": 148,
+              "combo_count": 1074,
+              "range_pct": "81.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs CO",
+              "file": "03_BB vs CO.json",
+              "hand_count": 146,
+              "combo_count": 1050,
+              "range_pct": "79.2%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP",
+              "file": "04_BB vs MP.json",
+              "hand_count": 131,
+              "combo_count": 870,
+              "range_pct": "65.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs UTG",
+              "file": "05_BB vs UTG.json",
+              "hand_count": 125,
+              "combo_count": 798,
+              "range_pct": "60.2%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs BU",
+              "file": "06_SB vs BU.json",
+              "hand_count": 62,
+              "combo_count": 418,
+              "range_pct": "31.5%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs CO",
+              "file": "07_SB vs CO.json",
+              "hand_count": 56,
+              "combo_count": 370,
+              "range_pct": "27.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs MP",
+              "file": "08_SB vs MP.json",
+              "hand_count": 46,
+              "combo_count": 258,
+              "range_pct": "19.5%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs UTG",
+              "file": "09_SB vs UTG.json",
+              "hand_count": 40,
+              "combo_count": 218,
+              "range_pct": "16.4%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs CO",
+              "file": "10_BU vs CO.json",
+              "hand_count": 61,
+              "combo_count": 406,
+              "range_pct": "30.6%",
+              "has_notes": true
+            },
+            {
+              "name": "CO vs HJ",
+              "file": "11_CO vs HJ.json",
+              "hand_count": 35,
+              "combo_count": 208,
+              "range_pct": "15.7%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs MP",
+              "file": "12_BU vs MP.json",
+              "hand_count": 46,
+              "combo_count": 258,
+              "range_pct": "19.5%",
+              "has_notes": true
+            },
+            {
+              "name": "CO vs MP",
+              "file": "13_CO vs MP.json",
+              "hand_count": 26,
+              "combo_count": 156,
+              "range_pct": "11.8%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs MP",
+              "file": "14_HJ vs MP.json",
+              "hand_count": 21,
+              "combo_count": 132,
+              "range_pct": "10.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs UTG",
+              "file": "15_BU vs UTG.json",
+              "hand_count": 39,
+              "combo_count": 222,
+              "range_pct": "16.7%",
+              "has_notes": true
+            },
+            {
+              "name": "CO vs UTG",
+              "file": "16_CO vs UTG.json",
+              "hand_count": 23,
+              "combo_count": 140,
+              "range_pct": "10.6%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs UTG",
+              "file": "17_HJ vs UTG.json",
+              "hand_count": 19,
+              "combo_count": 114,
+              "range_pct": "8.6%",
+              "has_notes": true
+            },
+            {
+              "name": "MP vs UTG",
+              "file": "18_MP vs UTG.json",
+              "hand_count": 15,
+              "combo_count": 90,
+              "range_pct": "6.8%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+1 vs UTG",
+              "file": "19_UTG+1 vs UTG.json",
+              "hand_count": 13,
+              "combo_count": 80,
+              "range_pct": "6.0%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "Call51% (680 combos)",
+            "red": "3bet/broke2% (24 combos)",
+            "blue": "3bet/fold5% (60 combos)",
+            "brown": "Jam14% (180 combos)",
+            "light-green": "Call 2x10% (136 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rejamming",
+      "children": [
+        {
+          "name": "SB vs",
+          "positions": [
+            {
+              "name": "BTN",
+              "file": "01_BTN.json",
+              "hand_count": 61,
+              "combo_count": 398,
+              "range_pct": "30.0%"
+            },
+            {
+              "name": "CO",
+              "file": "02_CO.json",
+              "hand_count": 55,
+              "combo_count": 350,
+              "range_pct": "26.4%"
+            },
+            {
+              "name": "HJ",
+              "file": "03_HJ.json",
+              "hand_count": 46,
+              "combo_count": 282,
+              "range_pct": "21.3%"
+            },
+            {
+              "name": "MP",
+              "file": "04_MP.json",
+              "hand_count": 41,
+              "combo_count": 238,
+              "range_pct": "17.9%"
+            },
+            {
+              "name": "UTG2",
+              "file": "05_UTG2.json",
+              "hand_count": 36,
+              "combo_count": 210,
+              "range_pct": "15.8%"
+            },
+            {
+              "name": "UTG1",
+              "file": "06_UTG1.json",
+              "hand_count": 33,
+              "combo_count": 198,
+              "range_pct": "14.9%"
+            },
+            {
+              "name": "UTG",
+              "file": "07_UTG.json",
+              "hand_count": 32,
+              "combo_count": 194,
+              "range_pct": "14.6%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb10% (126 combos)",
+            "amber": "25bb3% (40 combos)",
+            "red": "3B/Call3% (40 combos)",
+            "blue": "20bb10% (128 combos)",
+            "lime": "15bb4% (48 combos)",
+            "grey": "3B Call / Jam < 30bb1% (16 combos)"
+          }
+        },
+        {
+          "name": "BB vs",
+          "positions": [
+            {
+              "name": "SB",
+              "file": "01_SB.json",
+              "hand_count": 71,
+              "combo_count": 438,
+              "range_pct": "33.0%"
+            },
+            {
+              "name": "BTN",
+              "file": "02_BTN.json",
+              "hand_count": 67,
+              "combo_count": 446,
+              "range_pct": "33.6%"
+            },
+            {
+              "name": "CO",
+              "file": "03_CO.json",
+              "hand_count": 54,
+              "combo_count": 314,
+              "range_pct": "23.7%"
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 46,
+              "combo_count": 266,
+              "range_pct": "20.1%"
+            },
+            {
+              "name": "MP",
+              "file": "05_MP.json",
+              "hand_count": 38,
+              "combo_count": 218,
+              "range_pct": "16.4%"
+            },
+            {
+              "name": "UTG2",
+              "file": "06_UTG2.json",
+              "hand_count": 33,
+              "combo_count": 198,
+              "range_pct": "14.9%"
+            },
+            {
+              "name": "UTG1",
+              "file": "07_UTG1.json",
+              "hand_count": 31,
+              "combo_count": 190,
+              "range_pct": "14.3%"
+            },
+            {
+              "name": "UTG",
+              "file": "08_UTG.json",
+              "hand_count": 28,
+              "combo_count": 178,
+              "range_pct": "13.4%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb6% (80 combos)",
+            "amber": "25bb3% (36 combos)",
+            "red": "3B/Call5% (62 combos)",
+            "blue": "20bb11% (152 combos)",
+            "lime": "15bb8% (108 combos)"
+          }
+        },
+        {
+          "name": "BU vs",
+          "positions": [
+            {
+              "name": "CO",
+              "file": "01_CO.json",
+              "hand_count": 48,
+              "combo_count": 282,
+              "range_pct": "21.3%"
+            },
+            {
+              "name": "HJ",
+              "file": "02_HJ.json",
+              "hand_count": 39,
+              "combo_count": 230,
+              "range_pct": "17.3%"
+            },
+            {
+              "name": "MP",
+              "file": "03_MP.json",
+              "hand_count": 28,
+              "combo_count": 172,
+              "range_pct": "13.0%"
+            },
+            {
+              "name": "UTG2",
+              "file": "04_UTG2.json",
+              "hand_count": 22,
+              "combo_count": 136,
+              "range_pct": "10.3%"
+            },
+            {
+              "name": "UTG1",
+              "file": "05_UTG1.json",
+              "hand_count": 20,
+              "combo_count": 128,
+              "range_pct": "9.7%"
+            },
+            {
+              "name": "UTG",
+              "file": "06_UTG.json",
+              "hand_count": 19,
+              "combo_count": 124,
+              "range_pct": "9.4%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb3% (40 combos)",
+            "amber": "25bb3% (42 combos)",
+            "red": "3B/Call5% (72 combos)",
+            "blue": "20bb8% (100 combos)",
+            "lime": "15bb2% (28 combos)"
+          }
+        },
+        {
+          "name": "CO vs",
+          "positions": [
+            {
+              "name": "HJ",
+              "file": "01_HJ.json",
+              "hand_count": 32,
+              "combo_count": 190,
+              "range_pct": "14.3%"
+            },
+            {
+              "name": "MP",
+              "file": "02_MP.json",
+              "hand_count": 26,
+              "combo_count": 154,
+              "range_pct": "11.6%"
+            },
+            {
+              "name": "UTG2",
+              "file": "03_UTG2.json",
+              "hand_count": 22,
+              "combo_count": 128,
+              "range_pct": "9.7%"
+            },
+            {
+              "name": "UTG1",
+              "file": "04_UTG1.json",
+              "hand_count": 18,
+              "combo_count": 112,
+              "range_pct": "8.4%"
+            },
+            {
+              "name": "UTG",
+              "file": "05_UTG.json",
+              "hand_count": 16,
+              "combo_count": 102,
+              "range_pct": "7.7%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb1% (18 combos)",
+            "amber": "25bb1% (10 combos)",
+            "red": "3B/Call4% (50 combos)",
+            "blue": "20bb5% (70 combos)",
+            "lime": "15bb3% (42 combos)"
+          }
+        },
+        {
+          "name": "HJ vs",
+          "positions": [
+            {
+              "name": "MP",
+              "file": "01_MP.json",
+              "hand_count": 23,
+              "combo_count": 140,
+              "range_pct": "10.6%"
+            },
+            {
+              "name": "UTG2",
+              "file": "02_UTG2.json",
+              "hand_count": 19,
+              "combo_count": 116,
+              "range_pct": "8.7%"
+            },
+            {
+              "name": "UTG1",
+              "file": "03_UTG1.json",
+              "hand_count": 17,
+              "combo_count": 106,
+              "range_pct": "8.0%"
+            },
+            {
+              "name": "UTG",
+              "file": "04_UTG.json",
+              "hand_count": 16,
+              "combo_count": 102,
+              "range_pct": "7.7%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb2% (20 combos)",
+            "amber": "25bb1% (12 combos)",
+            "red": "3B/Call3% (40 combos)",
+            "blue": "20bb3% (38 combos)",
+            "lime": "15bb2% (30 combos)"
+          }
+        },
+        {
+          "name": "MP vs",
+          "positions": [
+            {
+              "name": "UTG",
+              "file": "01_UTG.json",
+              "hand_count": 13,
+              "combo_count": 82,
+              "range_pct": "6.2%"
+            },
+            {
+              "name": "UTG1",
+              "file": "02_UTG1.json",
+              "hand_count": 13,
+              "combo_count": 82,
+              "range_pct": "6.2%"
+            },
+            {
+              "name": "UTG2",
+              "file": "03_UTG2.json",
+              "hand_count": 16,
+              "combo_count": 96,
+              "range_pct": "7.2%"
+            }
+          ],
+          "color_legend": {
+            "amber": "25bb1% (10 combos)",
+            "red": "3B/Call3% (40 combos)",
+            "blue": "20bb2% (26 combos)",
+            "lime": "15bb0% (6 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Calling Rejams",
+      "children": [
+        {
+          "name": "SB vs",
+          "positions": [
+            {
+              "name": "BB",
+              "file": "01_BB.json",
+              "hand_count": 35,
+              "combo_count": 238,
+              "range_pct": "17.9%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb6% (84 combos)",
+            "amber": "25bb2% (32 combos)",
+            "blue": "20bb3% (42 combos)",
+            "lime": "15bb6% (80 combos)"
+          }
+        },
+        {
+          "name": "BU vs",
+          "positions": [
+            {
+              "name": "BB",
+              "file": "01_BB.json",
+              "hand_count": 31,
+              "combo_count": 206,
+              "range_pct": "15.5%"
+            },
+            {
+              "name": "SB",
+              "file": "02_SB.json",
+              "hand_count": 33,
+              "combo_count": 214,
+              "range_pct": "16.1%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb6% (84 combos)",
+            "amber": "25bb2% (22 combos)",
+            "blue": "20bb3% (42 combos)",
+            "lime": "15bb4% (58 combos)"
+          }
+        },
+        {
+          "name": "MP vs",
+          "positions": [
+            {
+              "name": "CO",
+              "file": "01_CO.json",
+              "hand_count": 13,
+              "combo_count": 84,
+              "range_pct": "6.3%"
+            },
+            {
+              "name": "BU",
+              "file": "02_BU.json",
+              "hand_count": 13,
+              "combo_count": 84,
+              "range_pct": "6.3%"
+            },
+            {
+              "name": "SB",
+              "file": "03_SB.json",
+              "hand_count": 18,
+              "combo_count": 116,
+              "range_pct": "8.7%"
+            },
+            {
+              "name": "BB",
+              "file": "04_BB.json",
+              "hand_count": 18,
+              "combo_count": 116,
+              "range_pct": "8.7%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb3% (40 combos)",
+            "amber": "25bb0% (6 combos)",
+            "blue": "20bb2% (22 combos)",
+            "lime": "15bb1% (16 combos)"
+          }
+        },
+        {
+          "name": "CO vs",
+          "positions": [
+            {
+              "name": "BTN",
+              "file": "01_BTN.json",
+              "hand_count": 25,
+              "combo_count": 164,
+              "range_pct": "12.4%"
+            },
+            {
+              "name": "SB",
+              "file": "02_SB.json",
+              "hand_count": 29,
+              "combo_count": 196,
+              "range_pct": "14.8%"
+            },
+            {
+              "name": "BB",
+              "file": "03_BB.json",
+              "hand_count": 27,
+              "combo_count": 180,
+              "range_pct": "13.6%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb5% (68 combos)",
+            "amber": "25bb1% (10 combos)",
+            "blue": "20bb2% (22 combos)",
+            "lime": "15bb5% (64 combos)"
+          }
+        },
+        {
+          "name": "UTG vs",
+          "positions": [
+            {
+              "name": "UTG1",
+              "file": "01_UTG1.json",
+              "hand_count": 12,
+              "combo_count": 80,
+              "range_pct": "6.0%"
+            },
+            {
+              "name": "UTG2",
+              "file": "02_UTG2.json",
+              "hand_count": 13,
+              "combo_count": 84,
+              "range_pct": "6.3%"
+            },
+            {
+              "name": "MP",
+              "file": "03_MP.json",
+              "hand_count": 13,
+              "combo_count": 84,
+              "range_pct": "6.3%"
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 13,
+              "combo_count": 84,
+              "range_pct": "6.3%"
+            },
+            {
+              "name": "CO",
+              "file": "05_CO.json",
+              "hand_count": 13,
+              "combo_count": 84,
+              "range_pct": "6.3%"
+            },
+            {
+              "name": "SB/BB/BU",
+              "file": "06_SB_BB_BU.json",
+              "hand_count": 16,
+              "combo_count": 106,
+              "range_pct": "8.0%"
+            }
+          ],
+          "color_legend": {
+            "green": "30bb3% (40 combos)",
+            "amber": "25bb0% (6 combos)",
+            "blue": "20bb0% (4 combos)",
+            "lime": "15bb2% (30 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "HU",
+      "children": [
+        {
+          "name": "25bb+ OOP",
+          "positions": [
+            {
+              "name": "25-30bb",
+              "file": "01_25-30bb.json",
+              "hand_count": 153,
+              "combo_count": 1134,
+              "range_pct": "85.5%",
+              "has_notes": true
+            },
+            {
+              "name": "30-40bb",
+              "file": "02_30-40bb.json",
+              "hand_count": 153,
+              "combo_count": 1134,
+              "range_pct": "85.5%",
+              "has_notes": true
+            },
+            {
+              "name": "40-50bb",
+              "file": "03_40-50bb.json",
+              "hand_count": 155,
+              "combo_count": 1158,
+              "range_pct": "87.3%",
+              "has_notes": true
+            },
+            {
+              "name": "50bb+",
+              "file": "04_50bb+.json",
+              "hand_count": 153,
+              "combo_count": 1134,
+              "range_pct": "85.5%",
+              "has_notes": true
+            },
+            {
+              "name": "50bb+ vs fish",
+              "file": "05_50bb+ vs fish.json",
+              "hand_count": 154,
+              "combo_count": 1146,
+              "range_pct": "86.4%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "brown": "All in10% (130 combos)",
+            "teal": "Call vs 2x raise (otherwise fold)8% (108 combos)",
+            "pink": "3bet/broke8% (106 combos)",
+            "light-green": "Call vs <2.5x raise54% (716 combos)",
+            "deep-orange": "Bluff 3bet5% (61 combos)"
+          }
+        },
+        {
+          "name": "25bb+ from SB",
+          "positions": [
+            {
+              "name": "25-35bb",
+              "file": "01_25-35bb.json",
+              "hand_count": 167,
+              "combo_count": 1302,
+              "range_pct": "98.2%",
+              "has_notes": true
+            },
+            {
+              "name": "35-50bb",
+              "file": "02_35-50bb.json",
+              "hand_count": 151,
+              "combo_count": 1110,
+              "range_pct": "83.7%",
+              "has_notes": true
+            },
+            {
+              "name": "50bb+",
+              "file": "03_50bb+.json",
+              "hand_count": 151,
+              "combo_count": 1110,
+              "range_pct": "83.7%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "red": "limp/call vs 3.5x raise21% (284 combos)",
+            "teal": "Openraise/call 3x 3bet21% (281 combos)",
+            "pink": "OPENRaise/call reshove + 4bet all in (non AI 4bet with JJ+)6% (80 combos)",
+            "light-green": "Openraise/fold18% (236 combos)",
+            "orange": "Openraise/4bet all in3% (41 combos)",
+            "deep-purple": "limp/fold29% (390 combos)"
+          }
+        },
+        {
+          "name": "<25bb OOP",
+          "positions": [
+            {
+              "name": "20-25bb vs raise",
+              "file": "01_20-25bb vs raise.json",
+              "hand_count": 152,
+              "combo_count": 1122,
+              "range_pct": "84.6%"
+            },
+            {
+              "name": "15-20bb vs raise",
+              "file": "02_15-20bb vs raise.json",
+              "hand_count": 157,
+              "combo_count": 1182,
+              "range_pct": "89.1%"
+            },
+            {
+              "name": "20-25bb vs limp",
+              "file": "03_20-25bb vs limp.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "15-20bb vs LIMP",
+              "file": "04_15-20bb vs LIMP.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "10-15bb vs limp",
+              "file": "05_10-15bb vs limp.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "10-15bb vs raise",
+              "file": "06_10-15bb vs raise.json",
+              "hand_count": 151,
+              "combo_count": 1110,
+              "range_pct": "83.7%"
+            }
+          ],
+          "color_legend": {
+            "brown": "Reshove All in16% (214 combos)",
+            "teal": "Call vs 2x raise (otherwise fold)7% (90 combos)",
+            "pink": "3bet (3x) / broke6% (80 combos)",
+            "light-green": "Call vs <2.5x raise52% (684 combos)",
+            "deep-orange": "Bluff 3bet3% (42 combos)"
+          }
+        },
+        {
+          "name": "<25bb from SB",
+          "positions": [
+            {
+              "name": "MIX SB 20/25bb",
+              "file": "01_MIX SB 20_25bb.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "MIX 15/20bb",
+              "file": "02_MIX 15_20bb.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "Mix 10/15bb",
+              "file": "03_Mix 10_15bb.json",
+              "hand_count": 160,
+              "combo_count": 1218,
+              "range_pct": "91.9%"
+            },
+            {
+              "name": "Limp/Shoving 8-10bb",
+              "file": "04_Limp_Shoving 8-10bb.json",
+              "hand_count": 142,
+              "combo_count": 1018,
+              "range_pct": "76.8%"
+            },
+            {
+              "name": "Exploitativ vs Fish 20-25bb",
+              "file": "05_Exploitativ vs Fish 20-25bb.json",
+              "hand_count": 158,
+              "combo_count": 1194,
+              "range_pct": "90.0%"
+            },
+            {
+              "name": "EXploitativ vs fish 15-20bb",
+              "file": "06_EXploitativ vs fish 15-20bb.json",
+              "hand_count": 153,
+              "combo_count": 1134,
+              "range_pct": "85.5%"
+            }
+          ],
+          "color_legend": {
+            "red": "limp/call vs raise (<3.5x)14% (188 combos)",
+            "blue": "limp/jam vs raise3% (42 combos)",
+            "lime": "Openraise/call vs <3x 3 bet, Fold to shove15% (195 combos)",
+            "pink": "Openraise/call vs reshove17% (228 combos)",
+            "light-green": "Openraise/fold25% (330 combos)",
+            "deep-purple": "limp/fold25% (330 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Squeezing",
+      "children": [
+        {
+          "name": "Squeezing 40bb+",
+          "positions": [
+            {
+              "name": "BB vs EP/MP",
+              "file": "01_BB vs EP_MP.json",
+              "hand_count": 14,
+              "combo_count": 80,
+              "range_pct": "6.0%"
+            },
+            {
+              "name": "BB vs MP/LP",
+              "file": "02_BB vs MP_LP.json",
+              "hand_count": 23,
+              "combo_count": 118,
+              "range_pct": "8.9%"
+            },
+            {
+              "name": "BB VS CO/BU/SB",
+              "file": "03_BB VS CO_BU_SB.json",
+              "hand_count": 39,
+              "combo_count": 224,
+              "range_pct": "16.9%"
+            },
+            {
+              "name": "SB vs EP/MP",
+              "file": "04_SB vs EP_MP.json",
+              "hand_count": 20,
+              "combo_count": 122,
+              "range_pct": "9.2%"
+            },
+            {
+              "name": "SB vs MP/LP",
+              "file": "05_SB vs MP_LP.json",
+              "hand_count": 21,
+              "combo_count": 126,
+              "range_pct": "9.5%"
+            },
+            {
+              "name": "SB vs HJ/CO/BU",
+              "file": "06_SB vs HJ_CO_BU.json",
+              "hand_count": 30,
+              "combo_count": 164,
+              "range_pct": "12.4%"
+            },
+            {
+              "name": "BU vs EP/MP",
+              "file": "07_BU vs EP_MP.json",
+              "hand_count": 12,
+              "combo_count": 80,
+              "range_pct": "6.0%"
+            },
+            {
+              "name": "BU vs MP/LP",
+              "file": "08_BU vs MP_LP.json",
+              "hand_count": 20,
+              "combo_count": 106,
+              "range_pct": "8.0%"
+            },
+            {
+              "name": "BU vs HJ/CO",
+              "file": "09_BU vs HJ_CO.json",
+              "hand_count": 44,
+              "combo_count": 290,
+              "range_pct": "21.9%"
+            },
+            {
+              "name": "HJ vs EP/MP",
+              "file": "10_HJ vs EP_MP.json",
+              "hand_count": 12,
+              "combo_count": 72,
+              "range_pct": "5.4%"
+            },
+            {
+              "name": "HJ vs MP/MP",
+              "file": "11_HJ vs MP_MP.json",
+              "hand_count": 14,
+              "combo_count": 88,
+              "range_pct": "6.6%"
+            },
+            {
+              "name": "MP vs EP/EP or EP/MP",
+              "file": "12_MP vs EP_EP or EP_MP.json",
+              "hand_count": 8,
+              "combo_count": 54,
+              "range_pct": "4.1%"
+            },
+            {
+              "name": "SB vs 20bb CO open + BU flat",
+              "file": "13_SB vs 20bb CO open + BU flat.json",
+              "hand_count": 52,
+              "combo_count": 354,
+              "range_pct": "26.7%"
+            }
+          ],
+          "color_legend": {
+            "green": "Squeeze call3% (42 combos)",
+            "red": "Squeeze / Fold2% (20 combos)"
+          }
+        },
+        {
+          "name": "Defending vs Squeeze as PFA 100bb",
+          "positions": [
+            {
+              "name": "UTG",
+              "file": "01_UTG.json",
+              "hand_count": 16,
+              "combo_count": 92,
+              "range_pct": "6.9%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+1",
+              "file": "02_UTG+1.json",
+              "hand_count": 14,
+              "combo_count": 80,
+              "range_pct": "6.0%",
+              "has_notes": true
+            },
+            {
+              "name": "MP",
+              "file": "03_MP.json",
+              "hand_count": 19,
+              "combo_count": 114,
+              "range_pct": "8.6%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 20,
+              "combo_count": 120,
+              "range_pct": "9.0%",
+              "has_notes": true
+            },
+            {
+              "name": "CO",
+              "file": "05_CO.json",
+              "hand_count": 29,
+              "combo_count": 166,
+              "range_pct": "12.5%",
+              "has_notes": true
+            },
+            {
+              "name": "BTN",
+              "file": "06_BTN.json",
+              "hand_count": 47,
+              "combo_count": 262,
+              "range_pct": "19.8%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "4bet/broke1% (12 combos)",
+            "amber": "Call3% (38 combos)",
+            "blue": "Call IP1% (12 combos)",
+            "lime": "Call with fish in hand2% (30 combos)"
+          }
+        },
+        {
+          "name": "Defending vs Squeeze as PFA 60bb",
+          "positions": [
+            {
+              "name": "UTG",
+              "file": "01_UTG.json",
+              "hand_count": 14,
+              "combo_count": 80,
+              "range_pct": "6.0%",
+              "has_notes": true
+            },
+            {
+              "name": "UTG+1",
+              "file": "02_UTG+1.json",
+              "hand_count": 16,
+              "combo_count": 96,
+              "range_pct": "7.2%",
+              "has_notes": true
+            },
+            {
+              "name": "MP",
+              "file": "03_MP.json",
+              "hand_count": 18,
+              "combo_count": 108,
+              "range_pct": "8.1%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ",
+              "file": "04_HJ.json",
+              "hand_count": 18,
+              "combo_count": 108,
+              "range_pct": "8.1%",
+              "has_notes": true
+            },
+            {
+              "name": "CO",
+              "file": "05_CO.json",
+              "hand_count": 28,
+              "combo_count": 166,
+              "range_pct": "12.5%",
+              "has_notes": true
+            },
+            {
+              "name": "BTN",
+              "file": "06_BTN.json",
+              "hand_count": 41,
+              "combo_count": 230,
+              "range_pct": "17.3%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "All in3% (37 combos)",
+            "amber": "Call1% (13 combos)",
+            "blue": "Call IP1% (10 combos)",
+            "lime": "Call with fish in hand2% (20 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Multi-way",
+      "children": [
+        {
+          "name": "100bb",
+          "positions": [
+            {
+              "name": "BU vs EP open and EP flat",
+              "file": "01_BU vs EP open and EP flat.json",
+              "hand_count": 44,
+              "combo_count": 234,
+              "range_pct": "17.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs EP open and MP flat",
+              "file": "02_BU vs EP open and MP flat.json",
+              "hand_count": 45,
+              "combo_count": 238,
+              "range_pct": "17.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs EP open and CO flat",
+              "file": "03_BU vs EP open and CO flat.json",
+              "hand_count": 48,
+              "combo_count": 250,
+              "range_pct": "18.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs HJ open + CO flat",
+              "file": "04_BU vs HJ open + CO flat.json",
+              "hand_count": 53,
+              "combo_count": 278,
+              "range_pct": "21.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs MP open + CO flat",
+              "file": "05_BU vs MP open + CO flat.json",
+              "hand_count": 49,
+              "combo_count": 254,
+              "range_pct": "19.2%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs EP open and EP flat",
+              "file": "06_HJ vs EP open and EP flat.json",
+              "hand_count": 24,
+              "combo_count": 134,
+              "range_pct": "10.1%",
+              "has_notes": true
+            },
+            {
+              "name": "EP+2 vs EP open + EP+1 flat",
+              "file": "07_EP+2 vs EP open + EP+1 flat.json",
+              "hand_count": 15,
+              "combo_count": 90,
+              "range_pct": "6.8%",
+              "has_notes": true
+            },
+            {
+              "name": "MP vs EP open + EP flat",
+              "file": "08_MP vs EP open + EP flat.json",
+              "hand_count": 17,
+              "combo_count": 100,
+              "range_pct": "7.5%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs EP open & EP/MP flatcall",
+              "file": "09_SB vs EP open & EP_MP flatcall.json",
+              "hand_count": 37,
+              "combo_count": 198,
+              "range_pct": "14.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs CO open + BU flat",
+              "file": "10_SB vs CO open + BU flat.json",
+              "hand_count": 47,
+              "combo_count": 262,
+              "range_pct": "19.8%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs EP open + LP flat",
+              "file": "11_SB vs EP open + LP flat.json",
+              "hand_count": 39,
+              "combo_count": 206,
+              "range_pct": "15.5%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open & SB flatcall",
+              "file": "12_BB vs EP open & SB flatcall.json",
+              "hand_count": 102,
+              "combo_count": 602,
+              "range_pct": "45.4%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open & BU/CO flatcall",
+              "file": "13_BB vs EP open & BU_CO flatcall.json",
+              "hand_count": 97,
+              "combo_count": 566,
+              "range_pct": "42.7%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open & EP/MP flatcall",
+              "file": "14_BB vs EP open & EP_MP flatcall.json",
+              "hand_count": 86,
+              "combo_count": 498,
+              "range_pct": "37.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP open + LP flatcall",
+              "file": "15_BB vs MP open + LP flatcall.json",
+              "hand_count": 95,
+              "combo_count": 558,
+              "range_pct": "42.1%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP open + SB flatcall",
+              "file": "16_BB vs MP open + SB flatcall.json",
+              "hand_count": 116,
+              "combo_count": 722,
+              "range_pct": "54.4%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs CO open and BU flat",
+              "file": "17_BB vs CO open and BU flat.json",
+              "hand_count": 120,
+              "combo_count": 754,
+              "range_pct": "56.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU open + SB flat",
+              "file": "18_BB vs BU open + SB flat.json",
+              "hand_count": 133,
+              "combo_count": 894,
+              "range_pct": "67.4%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "Call12% (157 combos)",
+            "amber": "Bluff Squeeze to 11bb1% (14 combos)",
+            "red": "Squeeze/call to 11bb3% (37 combos)"
+          }
+        },
+        {
+          "name": "40bb",
+          "positions": [
+            {
+              "name": "BU vs HJ open & CO Flatcall",
+              "file": "01_BU vs HJ open & CO Flatcall.json",
+              "hand_count": 52,
+              "combo_count": 274,
+              "range_pct": "20.7%"
+            },
+            {
+              "name": "BU vs EP open + EP flat",
+              "file": "02_BU vs EP open + EP flat.json",
+              "hand_count": 47,
+              "combo_count": 238,
+              "range_pct": "17.9%"
+            },
+            {
+              "name": "BU vs EP open + MP flat",
+              "file": "03_BU vs EP open + MP flat.json",
+              "hand_count": 51,
+              "combo_count": 262,
+              "range_pct": "19.8%"
+            },
+            {
+              "name": "BU vs EP open + CO flat",
+              "file": "04_BU vs EP open + CO flat.json",
+              "hand_count": 47,
+              "combo_count": 246,
+              "range_pct": "18.6%"
+            },
+            {
+              "name": "CO vs EP open + EP flat",
+              "file": "05_CO vs EP open + EP flat.json",
+              "hand_count": 29,
+              "combo_count": 158,
+              "range_pct": "11.9%"
+            },
+            {
+              "name": "CO vs EP open + MP flat",
+              "file": "06_CO vs EP open + MP flat.json",
+              "hand_count": 31,
+              "combo_count": 174,
+              "range_pct": "13.1%"
+            },
+            {
+              "name": "CO vs MP open + HJ flat",
+              "file": "07_CO vs MP open + HJ flat.json",
+              "hand_count": 37,
+              "combo_count": 206,
+              "range_pct": "15.5%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs EP open + EP/MP flat",
+              "file": "08_HJ vs EP open + EP_MP flat.json",
+              "hand_count": 24,
+              "combo_count": 134,
+              "range_pct": "10.1%",
+              "has_notes": true
+            },
+            {
+              "name": "MP vs EP open + EP/MP flat",
+              "file": "09_MP vs EP open + EP_MP flat.json",
+              "hand_count": 16,
+              "combo_count": 96,
+              "range_pct": "7.2%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs EP open + LP flatcall",
+              "file": "10_SB vs EP open + LP flatcall.json",
+              "hand_count": 32,
+              "combo_count": 178,
+              "range_pct": "13.4%"
+            },
+            {
+              "name": "SB vs EP open + EP/MP flatcall",
+              "file": "11_SB vs EP open + EP_MP flatcall.json",
+              "hand_count": 29,
+              "combo_count": 158,
+              "range_pct": "11.9%"
+            },
+            {
+              "name": "SB vs CO open + BU flat",
+              "file": "12_SB vs CO open + BU flat.json",
+              "hand_count": 43,
+              "combo_count": 238,
+              "range_pct": "17.9%"
+            },
+            {
+              "name": "BB vs EP open & EP/MP flatcall",
+              "file": "13_BB vs EP open & EP_MP flatcall.json",
+              "hand_count": 98,
+              "combo_count": 522,
+              "range_pct": "39.4%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open + BU/CO flatcall",
+              "file": "14_BB vs EP open + BU_CO flatcall.json",
+              "hand_count": 105,
+              "combo_count": 598,
+              "range_pct": "45.1%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open + SB flatcall",
+              "file": "15_BB vs EP open + SB flatcall.json",
+              "hand_count": 122,
+              "combo_count": 762,
+              "range_pct": "57.5%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP open + LP flatcall",
+              "file": "16_BB vs MP open + LP flatcall.json",
+              "hand_count": 108,
+              "combo_count": 618,
+              "range_pct": "46.6%"
+            },
+            {
+              "name": "BB vs MP open + SB flatcall",
+              "file": "17_BB vs MP open + SB flatcall.json",
+              "hand_count": 124,
+              "combo_count": 786,
+              "range_pct": "59.3%"
+            },
+            {
+              "name": "BB vs CO open and BU flat",
+              "file": "18_BB vs CO open and BU flat.json",
+              "hand_count": 125,
+              "combo_count": 798,
+              "range_pct": "60.2%"
+            },
+            {
+              "name": "BB vs BU open + SB flat",
+              "file": "19_BB vs BU open + SB flat.json",
+              "hand_count": 139,
+              "combo_count": 966,
+              "range_pct": "72.9%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call11% (150 combos)",
+            "amber": "Bluff Squeeze to 9bb3% (36 combos)",
+            "red": "3bet/call to 9bb3% (38 combos)",
+            "blue": "All in2% (30 combos)"
+          }
+        },
+        {
+          "name": "20bb",
+          "positions": [
+            {
+              "name": "BU vs CO open + HJ flat",
+              "file": "01_BU vs CO open + HJ flat.json",
+              "hand_count": 39,
+              "combo_count": 222,
+              "range_pct": "16.7%"
+            },
+            {
+              "name": "BU vs EP open + EP flat",
+              "file": "02_BU vs EP open + EP flat.json",
+              "hand_count": 25,
+              "combo_count": 142,
+              "range_pct": "10.7%"
+            },
+            {
+              "name": "BU vs EP open + MP flat",
+              "file": "03_BU vs EP open + MP flat.json",
+              "hand_count": 26,
+              "combo_count": 146,
+              "range_pct": "11.0%"
+            },
+            {
+              "name": "BU vs EP open + CO flat",
+              "file": "04_BU vs EP open + CO flat.json",
+              "hand_count": 29,
+              "combo_count": 166,
+              "range_pct": "12.5%"
+            },
+            {
+              "name": "CO vs EP open + EP flat",
+              "file": "05_CO vs EP open + EP flat.json",
+              "hand_count": 16,
+              "combo_count": 96,
+              "range_pct": "7.2%"
+            },
+            {
+              "name": "CO vs EP open + MP flat",
+              "file": "06_CO vs EP open + MP flat.json",
+              "hand_count": 13,
+              "combo_count": 80,
+              "range_pct": "6.0%"
+            },
+            {
+              "name": "CO vs MP open + HJ flat",
+              "file": "07_CO vs MP open + HJ flat.json",
+              "hand_count": 16,
+              "combo_count": 96,
+              "range_pct": "7.2%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs EP open + EP/MP flat",
+              "file": "08_HJ vs EP open + EP_MP flat.json",
+              "hand_count": 13,
+              "combo_count": 80,
+              "range_pct": "6.0%",
+              "has_notes": true
+            },
+            {
+              "name": "MP vs EP open + EP/MP flat",
+              "file": "09_MP vs EP open + EP_MP flat.json",
+              "hand_count": 13,
+              "combo_count": 80,
+              "range_pct": "6.0%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open & EP/MP flatcall",
+              "file": "10_BB vs EP open & EP_MP flatcall.json",
+              "hand_count": 93,
+              "combo_count": 502,
+              "range_pct": "37.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open + BU/CO flatcall",
+              "file": "11_BB vs EP open + BU_CO flatcall.json",
+              "hand_count": 101,
+              "combo_count": 590,
+              "range_pct": "44.5%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs EP open + SB flatcall",
+              "file": "12_BB vs EP open + SB flatcall.json",
+              "hand_count": 126,
+              "combo_count": 810,
+              "range_pct": "61.1%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs EP open + LP flatcall",
+              "file": "13_SB vs EP open + LP flatcall.json",
+              "hand_count": 31,
+              "combo_count": 198,
+              "range_pct": "14.9%"
+            },
+            {
+              "name": "SB vs EP open + EP/MP flatcall",
+              "file": "14_SB vs EP open + EP_MP flatcall.json",
+              "hand_count": 26,
+              "combo_count": 162,
+              "range_pct": "12.2%"
+            },
+            {
+              "name": "SB vs CO open + BU flat",
+              "file": "15_SB vs CO open + BU flat.json",
+              "hand_count": 52,
+              "combo_count": 354,
+              "range_pct": "26.7%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP open + LP flatcall",
+              "file": "16_BB vs MP open + LP flatcall.json",
+              "hand_count": 116,
+              "combo_count": 714,
+              "range_pct": "53.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs MP open + SB flatcall",
+              "file": "17_BB vs MP open + SB flatcall.json",
+              "hand_count": 124,
+              "combo_count": 786,
+              "range_pct": "59.3%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs CO open and BU flat",
+              "file": "18_BB vs CO open and BU flat.json",
+              "hand_count": 121,
+              "combo_count": 750,
+              "range_pct": "56.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs BU open + SB flat",
+              "file": "19_BB vs BU open + SB flat.json",
+              "hand_count": 139,
+              "combo_count": 966,
+              "range_pct": "72.9%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "Call1% (12 combos)",
+            "lime": "Jam15% (196 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "4B / Cold Calling 3B",
+      "children": [
+        {
+          "name": "100bb",
+          "positions": [
+            {
+              "name": "MP-BB vs UTG-UTG2",
+              "file": "01_MP-BB vs UTG-UTG2.json",
+              "hand_count": 7,
+              "combo_count": 44,
+              "range_pct": "3.3%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ-BB vs UTG+1/2-MP",
+              "file": "02_HJ-BB vs UTG+1_2-MP.json",
+              "hand_count": 7,
+              "combo_count": 44,
+              "range_pct": "3.3%",
+              "has_notes": true
+            },
+            {
+              "name": "CO-BB vs HJ/MP",
+              "file": "03_CO-BB vs HJ_MP.json",
+              "hand_count": 9,
+              "combo_count": 52,
+              "range_pct": "3.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB/BB vs CO/BU",
+              "file": "04_SB_BB vs CO_BU.json",
+              "hand_count": 13,
+              "combo_count": 78,
+              "range_pct": "5.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BB 5bet All in vs COopen,BU3bet,SB 4bet",
+              "file": "05_BB 5bet All in vs COopen,BU3bet,SB 4bet.json",
+              "hand_count": 3,
+              "combo_count": 16,
+              "range_pct": "1.2%"
+            }
+          ],
+          "color_legend": {
+            "green": "4bet & Broke1% (14 combos)",
+            "amber": "4bet/fold2% (25 combos)"
+          }
+        },
+        {
+          "name": "60bb",
+          "positions": [
+            {
+              "name": "BB-MP vs UTG/UTG2",
+              "file": "01_BB-MP vs UTG_UTG2.json",
+              "hand_count": 8,
+              "combo_count": 48,
+              "range_pct": "3.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BB-HJ vs UTG/MP",
+              "file": "02_BB-HJ vs UTG_MP.json",
+              "hand_count": 9,
+              "combo_count": 52,
+              "range_pct": "3.9%",
+              "has_notes": true
+            },
+            {
+              "name": "BB-CO vs HJ/MP",
+              "file": "03_BB-CO vs HJ_MP.json",
+              "hand_count": 10,
+              "combo_count": 64,
+              "range_pct": "4.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs CO/HJ",
+              "file": "04_BU vs CO_HJ.json",
+              "hand_count": 14,
+              "combo_count": 82,
+              "range_pct": "6.2%",
+              "has_notes": true
+            },
+            {
+              "name": "SB/BB vs CO/HJ",
+              "file": "05_SB_BB vs CO_HJ.json",
+              "hand_count": 13,
+              "combo_count": 78,
+              "range_pct": "5.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB/BB vs BU/CO",
+              "file": "06_SB_BB vs BU_CO.json",
+              "hand_count": 14,
+              "combo_count": 82,
+              "range_pct": "6.2%",
+              "has_notes": true
+            }
+          ],
+          "color_legend": {
+            "green": "All in1% (17 combos)",
+            "amber": "4bet/fold1% (9 combos)",
+            "red": "4bet/broke1% (17 combos)"
+          }
+        },
+        {
+          "name": "40bb",
+          "positions": [
+            {
+              "name": "MP vs MP/UTG & UTG/UTG",
+              "file": "01_MP vs MP_UTG & UTG_UTG.json",
+              "hand_count": 8,
+              "combo_count": 48,
+              "range_pct": "3.6%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ/CO/BU vs UTG/MP",
+              "file": "02_HJ_CO_BU vs UTG_MP.json",
+              "hand_count": 9,
+              "combo_count": 52,
+              "range_pct": "3.9%",
+              "has_notes": true
+            },
+            {
+              "name": "SB/BB vs UTG/MP",
+              "file": "03_SB_BB vs UTG_MP.json",
+              "hand_count": 9,
+              "combo_count": 60,
+              "range_pct": "4.5%"
+            },
+            {
+              "name": "CO/BU vs UTG+2/MP",
+              "file": "04_CO_BU vs UTG+2_MP.json",
+              "hand_count": 8,
+              "combo_count": 56,
+              "range_pct": "4.2%",
+              "has_notes": true
+            },
+            {
+              "name": "HJ vs MP/UTG",
+              "file": "05_HJ vs MP_UTG.json",
+              "hand_count": 7,
+              "combo_count": 44,
+              "range_pct": "3.3%"
+            },
+            {
+              "name": "CO vs MP/HJ",
+              "file": "06_CO vs MP_HJ.json",
+              "hand_count": 10,
+              "combo_count": 66,
+              "range_pct": "5.0%"
+            },
+            {
+              "name": "BU vs MP/HJ",
+              "file": "07_BU vs MP_HJ.json",
+              "hand_count": 11,
+              "combo_count": 70,
+              "range_pct": "5.3%"
+            },
+            {
+              "name": "SB vs MP/HJ",
+              "file": "08_SB vs MP_HJ.json",
+              "hand_count": 10,
+              "combo_count": 64,
+              "range_pct": "4.8%"
+            },
+            {
+              "name": "BB vs MP/HJ",
+              "file": "09_BB vs MP_HJ.json",
+              "hand_count": 12,
+              "combo_count": 74,
+              "range_pct": "5.6%"
+            },
+            {
+              "name": "SB/BB vs MP/BU",
+              "file": "10_SB_BB vs MP_BU.json",
+              "hand_count": 12,
+              "combo_count": 74,
+              "range_pct": "5.6%",
+              "has_notes": true
+            },
+            {
+              "name": "BU vs HJ/CO",
+              "file": "11_BU vs HJ_CO.json",
+              "hand_count": 14,
+              "combo_count": 90,
+              "range_pct": "6.8%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs HJ/CO",
+              "file": "12_SB vs HJ_CO.json",
+              "hand_count": 14,
+              "combo_count": 90,
+              "range_pct": "6.8%",
+              "has_notes": true
+            },
+            {
+              "name": "BB vs HJ/CO",
+              "file": "13_BB vs HJ_CO.json",
+              "hand_count": 15,
+              "combo_count": 94,
+              "range_pct": "7.1%",
+              "has_notes": true
+            },
+            {
+              "name": "SB vs CO/BU",
+              "file": "14_SB vs CO_BU.json",
+              "hand_count": 15,
+              "combo_count": 96,
+              "range_pct": "7.2%"
+            },
+            {
+              "name": "BB vs CO/BU",
+              "file": "15_BB vs CO_BU.json",
+              "hand_count": 15,
+              "combo_count": 96,
+              "range_pct": "7.2%"
+            }
+          ],
+          "color_legend": {
+            "green": "All-In2% (24 combos)",
+            "amber": "non AI 4bet to 13bb/fold0% (3 combos)",
+            "red": "non AI 4bet to 13bb/call all in1% (12 combos)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Defending",
+      "children": [
+        {
+          "name": "BB vs EP Multiway",
+          "positions": [
+            {
+              "name": "vs 2x",
+              "file": "01_vs 2x.json",
+              "hand_count": 121,
+              "combo_count": 790,
+              "range_pct": "59.6%"
+            },
+            {
+              "name": "vs 2.5x",
+              "file": "02_vs 2.5x.json",
+              "hand_count": 100,
+              "combo_count": 610,
+              "range_pct": "46.0%"
+            },
+            {
+              "name": "vs 3x",
+              "file": "03_vs 3x.json",
+              "hand_count": 80,
+              "combo_count": 426,
+              "range_pct": "32.1%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call47% (624 combos)",
+            "amber": "3B Fold / Jam < 35bb1% (12 combos)",
+            "red": "3B Value1% (12 combos)",
+            "blue": "Jam < 35bb",
+            "lime": "Jam < 30bb2% (22 combos)",
+            "cyan": "Jam < 25bb2% (20 combos)",
+            "brown": "Jam < 20bb5% (62 combos)",
+            "grey": "Flat / Jam < 35bb1% (10 combos)",
+            "teal": "3B Value / Jam < 35bb2% (22 combos)",
+            "indigo": "3B Value / Jam <25bb0% (6 combos)"
+          }
+        },
+        {
+          "name": "BB vs MP + CO/BU",
+          "positions": [
+            {
+              "name": "vs 2x",
+              "file": "01_vs 2x.json",
+              "hand_count": 113,
+              "combo_count": 734,
+              "range_pct": "55.4%"
+            },
+            {
+              "name": "vs 2.5x",
+              "file": "02_vs 2.5x.json",
+              "hand_count": 101,
+              "combo_count": 590,
+              "range_pct": "44.5%"
+            },
+            {
+              "name": "vs 3x",
+              "file": "03_vs 3x.json",
+              "hand_count": 89,
+              "combo_count": 462,
+              "range_pct": "34.8%"
+            }
+          ],
+          "color_legend": {
+            "green": "Call42% (552 combos)",
+            "amber": "3B Fold / Jam < 25bb1% (12 combos)",
+            "red": "3B Value1% (18 combos)",
+            "blue": "3B Value / Jam < 35bb2% (20 combos)",
+            "lime": "Jam < 30bb1% (10 combos)",
+            "cyan": "Jam < 25bb2% (24 combos)",
+            "brown": "Jam < 20bb6% (86 combos)",
+            "grey": "Jam <35bb1% (12 combos)"
+          }
+        },
+        {
+          "name": "BB vs SB Limp",
+          "positions": [
+            {
+              "name": "15-20bb",
+              "file": "01_15-20bb.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "20-25bb",
+              "file": "02_20-25bb.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "30bb-40bb",
+              "file": "03_30bb-40bb.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "40-50bb",
+              "file": "04_40-50bb.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            },
+            {
+              "name": "50bb+",
+              "file": "05_50bb+.json",
+              "hand_count": 169,
+              "combo_count": 1326,
+              "range_pct": "100.0%"
+            }
+          ],
+          "color_legend": {
+            "green": "check behind63% (833 combos)",
+            "amber": "3.5x bluff9% (118 combos)",
+            "red": "3.5x + broke9% (124 combos)",
+            "lime": "all-in19% (250 combos)"
+          }
+        }
+      ]
+    }
+  ],
+  "total_categories": 9,
+  "total_positions": 353,
+  "skipped": 1
+}

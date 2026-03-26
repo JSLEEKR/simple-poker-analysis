@@ -1,0 +1,10 @@
+{
+  "color_legend": {
+    "green": "Raise / Call or Jam vs 3B5% (62 combos)",
+    "lime": "Raise / Fold vs 3B27% (352 combos)",
+    "grey": "limp/call 12% (164 combos)",
+    "teal": "limp/fold22% (296 combos)",
+    "indigo": "Raise / Call 3B11% (140 combos)",
+    "pink": "Limp / Jam5% (60 combos)"
+  }
+}

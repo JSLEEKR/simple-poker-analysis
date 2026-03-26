@@ -1,0 +1,9 @@
+{
+  "color_legend": {
+    "brown": "All in10% (130 combos)",
+    "teal": "Call vs 2x raise (otherwise fold)8% (108 combos)",
+    "pink": "3bet/broke8% (106 combos)",
+    "light-green": "Call vs <2.5x raise54% (716 combos)",
+    "deep-orange": "Bluff 3bet5% (61 combos)"
+  }
+}

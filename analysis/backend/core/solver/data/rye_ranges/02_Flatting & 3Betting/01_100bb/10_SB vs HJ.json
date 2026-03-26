@@ -1,0 +1,423 @@
+{
+  "position": "SB vs HJ",
+  "all_hands": {
+    "22": "amber",
+    "33": "amber",
+    "44": "amber",
+    "55": "grey",
+    "66": "grey",
+    "77": "grey",
+    "88": [
+      {
+        "color": "grey",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "99": [
+      {
+        "color": "grey",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "AA": "brown",
+    "AKs": "brown",
+    "AQs": "red",
+    "AJs": "red",
+    "ATs": "amber",
+    "A9s": "amber",
+    "A8s": "amber",
+    "A7s": "blue",
+    "A6s": "blue",
+    "A5s": "blue",
+    "A4s": "blue",
+    "A3s": "blue",
+    "A2s": "blue",
+    "AKo": "brown",
+    "KK": "brown",
+    "KQs": "grey",
+    "KJs": "grey",
+    "KTs": "amber",
+    "K9s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "K8s": "blue",
+    "K7s": "blue",
+    "K6s": "blue",
+    "K5s": null,
+    "K4s": null,
+    "K3s": null,
+    "K2s": null,
+    "AQo": "blue",
+    "KQo": "amber",
+    "QQ": "brown",
+    "QJs": "amber",
+    "QTs": "blue",
+    "Q9s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "Q8s": null,
+    "Q7s": null,
+    "Q6s": null,
+    "Q5s": null,
+    "Q4s": null,
+    "Q3s": null,
+    "Q2s": null,
+    "AJo": "amber",
+    "KJo": "amber",
+    "QJo": "amber",
+    "JJ": "red",
+    "JTs": "blue",
+    "J9s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "J8s": null,
+    "J7s": null,
+    "J6s": null,
+    "J5s": null,
+    "J4s": null,
+    "J3s": null,
+    "J2s": null,
+    "ATo": "amber",
+    "KTo": null,
+    "QTo": null,
+    "JTo": null,
+    "TT": "red",
+    "T9s": "blue",
+    "T8s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "T7s": null,
+    "T6s": null,
+    "T5s": null,
+    "T4s": null,
+    "T3s": null,
+    "T2s": null,
+    "A9o": null,
+    "K9o": null,
+    "Q9o": null,
+    "J9o": null,
+    "T9o": null,
+    "98s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "97s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "96s": null,
+    "95s": null,
+    "94s": null,
+    "93s": null,
+    "92s": null,
+    "A8o": null,
+    "K8o": null,
+    "Q8o": null,
+    "J8o": null,
+    "T8o": null,
+    "98o": null,
+    "87s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "86s": null,
+    "85s": null,
+    "84s": null,
+    "83s": null,
+    "82s": null,
+    "A7o": null,
+    "K7o": null,
+    "Q7o": null,
+    "J7o": null,
+    "T7o": null,
+    "97o": null,
+    "87o": null,
+    "76s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "75s": null,
+    "74s": null,
+    "73s": null,
+    "72s": null,
+    "A6o": null,
+    "K6o": null,
+    "Q6o": null,
+    "J6o": null,
+    "T6o": null,
+    "96o": null,
+    "86o": null,
+    "76o": null,
+    "65s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "64s": null,
+    "63s": null,
+    "62s": null,
+    "A5o": null,
+    "K5o": null,
+    "Q5o": null,
+    "J5o": null,
+    "T5o": null,
+    "95o": null,
+    "85o": null,
+    "75o": null,
+    "65o": null,
+    "54s": [
+      {
+        "color": "blue",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "53s": null,
+    "52s": null,
+    "A4o": null,
+    "K4o": null,
+    "Q4o": null,
+    "J4o": null,
+    "T4o": null,
+    "94o": null,
+    "84o": null,
+    "74o": null,
+    "64o": null,
+    "54o": null,
+    "43s": null,
+    "42s": null,
+    "A3o": null,
+    "K3o": null,
+    "Q3o": null,
+    "J3o": null,
+    "T3o": null,
+    "93o": null,
+    "83o": null,
+    "73o": null,
+    "63o": null,
+    "53o": null,
+    "43o": null,
+    "32s": null,
+    "A2o": null,
+    "K2o": null,
+    "Q2o": null,
+    "J2o": null,
+    "T2o": null,
+    "92o": null,
+    "82o": null,
+    "72o": null,
+    "62o": null,
+    "52o": null,
+    "42o": null,
+    "32o": null
+  },
+  "included_hands": [
+    "AA",
+    "AKs",
+    "AQs",
+    "AJs",
+    "ATs",
+    "A9s",
+    "A8s",
+    "A7s",
+    "A6s",
+    "A5s",
+    "A4s",
+    "A3s",
+    "A2s",
+    "AKo",
+    "KK",
+    "KQs",
+    "KJs",
+    "KTs",
+    "K9s",
+    "K8s",
+    "K7s",
+    "K6s",
+    "AQo",
+    "KQo",
+    "QQ",
+    "QJs",
+    "QTs",
+    "Q9s",
+    "AJo",
+    "KJo",
+    "QJo",
+    "JJ",
+    "JTs",
+    "J9s",
+    "ATo",
+    "TT",
+    "T9s",
+    "T8s",
+    "99",
+    "98s",
+    "97s",
+    "88",
+    "87s",
+    "77",
+    "76s",
+    "66",
+    "65s",
+    "55",
+    "54s",
+    "44",
+    "33",
+    "22"
+  ],
+  "hand_count": 52,
+  "combo_count": 290,
+  "range_pct": "21.9%",
+  "color_groups": {
+    "brown": [
+      "AA",
+      "AKs",
+      "AKo",
+      "KK",
+      "QQ"
+    ],
+    "red": [
+      "AQs",
+      "AJs",
+      "JJ",
+      "TT",
+      "99",
+      "88"
+    ],
+    "amber": [
+      "ATs",
+      "A9s",
+      "A8s",
+      "KTs",
+      "K9s",
+      "KQo",
+      "QJs",
+      "Q9s",
+      "AJo",
+      "KJo",
+      "QJo",
+      "J9s",
+      "ATo",
+      "T8s",
+      "98s",
+      "97s",
+      "87s",
+      "76s",
+      "65s",
+      "54s",
+      "44",
+      "33",
+      "22"
+    ],
+    "blue": [
+      "A7s",
+      "A6s",
+      "A5s",
+      "A4s",
+      "A3s",
+      "A2s",
+      "K9s",
+      "K8s",
+      "K7s",
+      "K6s",
+      "AQo",
+      "QTs",
+      "Q9s",
+      "JTs",
+      "J9s",
+      "T9s",
+      "T8s",
+      "98s",
+      "97s",
+      "87s",
+      "76s",
+      "65s",
+      "54s"
+    ],
+    "grey": [
+      "KQs",
+      "KJs",
+      "99",
+      "88",
+      "77",
+      "66",
+      "55"
+    ]
+  },
+  "multi_color_count": 12,
+  "color_legend": {
+    "amber": "Call / Fold vs Squeeze9% (118 combos)",
+    "red": "3B / Call 4B2% (26 combos)",
+    "blue": "3B / Fold6% (80 combos)",
+    "brown": "3B / Call 4B or Jam3% (34 combos)",
+    "grey": "Call/call Squeeze2% (32 combos)"
+  }
+}

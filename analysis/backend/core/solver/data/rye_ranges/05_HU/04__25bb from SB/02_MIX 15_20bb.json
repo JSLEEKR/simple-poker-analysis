@@ -1,0 +1,999 @@
+{
+  "position": "MIX 15/20bb",
+  "all_hands": {
+    "22": "brown",
+    "33": "brown",
+    "44": "brown",
+    "55": "brown",
+    "66": "pink",
+    "77": "pink",
+    "88": "pink",
+    "99": "pink",
+    "AA": "pink",
+    "AKs": "pink",
+    "AQs": "pink",
+    "AJs": "pink",
+    "ATs": "pink",
+    "A9s": "pink",
+    "A8s": "amber",
+    "A7s": "amber",
+    "A6s": "amber",
+    "A5s": "amber",
+    "A4s": "amber",
+    "A3s": "amber",
+    "A2s": "brown",
+    "AKo": "pink",
+    "KK": "pink",
+    "KQs": "amber",
+    "KJs": "amber",
+    "KTs": "amber",
+    "K9s": "amber",
+    "K8s": "amber",
+    "K7s": "amber",
+    "K6s": "red",
+    "K5s": "red",
+    "K4s": "red",
+    "K3s": "red",
+    "K2s": "red",
+    "AQo": "pink",
+    "KQo": "pink",
+    "QQ": "pink",
+    "QJs": "amber",
+    "QTs": "amber",
+    "Q9s": "amber",
+    "Q8s": "amber",
+    "Q7s": "amber",
+    "Q6s": "red",
+    "Q5s": "red",
+    "Q4s": "red",
+    "Q3s": "red",
+    "Q2s": "red",
+    "AJo": "pink",
+    "KJo": [
+      {
+        "color": "pink",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "QJo": [
+      {
+        "color": "pink",
+        "weight": 50
+      },
+      {
+        "color": "lime",
+        "weight": 50
+      }
+    ],
+    "JJ": "pink",
+    "JTs": "pink",
+    "J9s": "amber",
+    "J8s": "amber",
+    "J7s": "red",
+    "J6s": "red",
+    "J5s": "red",
+    "J4s": "red",
+    "J3s": "red",
+    "J2s": "red",
+    "ATo": "pink",
+    "KTo": [
+      {
+        "color": "pink",
+        "weight": 50
+      },
+      {
+        "color": "lime",
+        "weight": 50
+      }
+    ],
+    "QTo": "lime",
+    "JTo": "lime",
+    "TT": "pink",
+    "T9s": "pink",
+    "T8s": "amber",
+    "T7s": "red",
+    "T6s": "red",
+    "T5s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "T4s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "T3s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "T2s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "A9o": [
+      {
+        "color": "brown",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "K9o": "lime",
+    "Q9o": "lime",
+    "J9o": "lime",
+    "T9o": "lime",
+    "98s": "amber",
+    "97s": "red",
+    "96s": "red",
+    "95s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "94s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "93s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "92s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "A8o": [
+      {
+        "color": "brown",
+        "weight": 50
+      },
+      {
+        "color": "amber",
+        "weight": 50
+      }
+    ],
+    "K8o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "Q8o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "J8o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "T8o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "98o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "87s": "brown",
+    "86s": "red",
+    "85s": "red",
+    "84s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "83s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "82s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "A7o": "brown",
+    "K7o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "Q7o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "J7o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "T7o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "97o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "87o": "light-green",
+    "76s": "brown",
+    "75s": "red",
+    "74s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "73s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "72s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "A6o": "brown",
+    "K6o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "Q6o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "J6o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "T6o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "96o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "86o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "76o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "65s": "red",
+    "64s": "red",
+    "63s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "62s": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "A5o": "brown",
+    "K5o": [
+      {
+        "color": "light-green",
+        "weight": 50
+      },
+      {
+        "color": "red",
+        "weight": 50
+      }
+    ],
+    "Q5o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "J5o": "deep-purple",
+    "T5o": "deep-purple",
+    "95o": "deep-purple",
+    "85o": "deep-purple",
+    "75o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "65o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "54s": "red",
+    "53s": "red",
+    "52s": "red",
+    "A4o": "brown",
+    "K4o": "red",
+    "Q4o": "deep-purple",
+    "J4o": "deep-purple",
+    "T4o": {
+      "color": "deep-purple",
+      "weight": 50
+    },
+    "94o": "deep-purple",
+    "84o": "deep-purple",
+    "74o": "deep-purple",
+    "64o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "54o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "43s": "red",
+    "42s": "red",
+    "A3o": "brown",
+    "K3o": "red",
+    "Q3o": "deep-purple",
+    "J3o": "deep-purple",
+    "T3o": "deep-purple",
+    "93o": "deep-purple",
+    "83o": "deep-purple",
+    "73o": "deep-purple",
+    "63o": "deep-purple",
+    "53o": [
+      {
+        "color": "deep-purple",
+        "weight": 50
+      },
+      {
+        "color": "light-green",
+        "weight": 50
+      }
+    ],
+    "43o": "deep-purple",
+    "32s": "red",
+    "A2o": "brown",
+    "K2o": "red",
+    "Q2o": "deep-purple",
+    "J2o": "deep-purple",
+    "T2o": "deep-purple",
+    "92o": "deep-purple",
+    "82o": "deep-purple",
+    "72o": "deep-purple",
+    "62o": "deep-purple",
+    "52o": "deep-purple",
+    "42o": "deep-purple",
+    "32o": {
+      "color": "deep-purple",
+      "weight": 50
+    }
+  },
+  "included_hands": [
+    "AA",
+    "AKs",
+    "AQs",
+    "AJs",
+    "ATs",
+    "A9s",
+    "A8s",
+    "A7s",
+    "A6s",
+    "A5s",
+    "A4s",
+    "A3s",
+    "A2s",
+    "AKo",
+    "KK",
+    "KQs",
+    "KJs",
+    "KTs",
+    "K9s",
+    "K8s",
+    "K7s",
+    "K6s",
+    "K5s",
+    "K4s",
+    "K3s",
+    "K2s",
+    "AQo",
+    "KQo",
+    "QQ",
+    "QJs",
+    "QTs",
+    "Q9s",
+    "Q8s",
+    "Q7s",
+    "Q6s",
+    "Q5s",
+    "Q4s",
+    "Q3s",
+    "Q2s",
+    "AJo",
+    "KJo",
+    "QJo",
+    "JJ",
+    "JTs",
+    "J9s",
+    "J8s",
+    "J7s",
+    "J6s",
+    "J5s",
+    "J4s",
+    "J3s",
+    "J2s",
+    "ATo",
+    "KTo",
+    "QTo",
+    "JTo",
+    "TT",
+    "T9s",
+    "T8s",
+    "T7s",
+    "T6s",
+    "T5s",
+    "T4s",
+    "T3s",
+    "T2s",
+    "A9o",
+    "K9o",
+    "Q9o",
+    "J9o",
+    "T9o",
+    "99",
+    "98s",
+    "97s",
+    "96s",
+    "95s",
+    "94s",
+    "93s",
+    "92s",
+    "A8o",
+    "K8o",
+    "Q8o",
+    "J8o",
+    "T8o",
+    "98o",
+    "88",
+    "87s",
+    "86s",
+    "85s",
+    "84s",
+    "83s",
+    "82s",
+    "A7o",
+    "K7o",
+    "Q7o",
+    "J7o",
+    "T7o",
+    "97o",
+    "87o",
+    "77",
+    "76s",
+    "75s",
+    "74s",
+    "73s",
+    "72s",
+    "A6o",
+    "K6o",
+    "Q6o",
+    "J6o",
+    "T6o",
+    "96o",
+    "86o",
+    "76o",
+    "66",
+    "65s",
+    "64s",
+    "63s",
+    "62s",
+    "A5o",
+    "K5o",
+    "Q5o",
+    "J5o",
+    "T5o",
+    "95o",
+    "85o",
+    "75o",
+    "65o",
+    "55",
+    "54s",
+    "53s",
+    "52s",
+    "A4o",
+    "K4o",
+    "Q4o",
+    "J4o",
+    "T4o",
+    "94o",
+    "84o",
+    "74o",
+    "64o",
+    "54o",
+    "44",
+    "43s",
+    "42s",
+    "A3o",
+    "K3o",
+    "Q3o",
+    "J3o",
+    "T3o",
+    "93o",
+    "83o",
+    "73o",
+    "63o",
+    "53o",
+    "43o",
+    "33",
+    "32s",
+    "A2o",
+    "K2o",
+    "Q2o",
+    "J2o",
+    "T2o",
+    "92o",
+    "82o",
+    "72o",
+    "62o",
+    "52o",
+    "42o",
+    "32o",
+    "22"
+  ],
+  "hand_count": 169,
+  "combo_count": 1326,
+  "range_pct": "100.0%",
+  "color_groups": {
+    "pink": [
+      "AA",
+      "AKs",
+      "AQs",
+      "AJs",
+      "ATs",
+      "A9s",
+      "AKo",
+      "KK",
+      "AQo",
+      "KQo",
+      "QQ",
+      "AJo",
+      "KJo",
+      "QJo",
+      "JJ",
+      "JTs",
+      "ATo",
+      "KTo",
+      "TT",
+      "T9s",
+      "99",
+      "88",
+      "77",
+      "66"
+    ],
+    "amber": [
+      "A8s",
+      "A7s",
+      "A6s",
+      "A5s",
+      "A4s",
+      "A3s",
+      "KQs",
+      "KJs",
+      "KTs",
+      "K9s",
+      "K8s",
+      "K7s",
+      "QJs",
+      "QTs",
+      "Q9s",
+      "Q8s",
+      "Q7s",
+      "KJo",
+      "J9s",
+      "J8s",
+      "T8s",
+      "A9o",
+      "98s",
+      "A8o"
+    ],
+    "brown": [
+      "A2s",
+      "A9o",
+      "A8o",
+      "87s",
+      "A7o",
+      "76s",
+      "A6o",
+      "A5o",
+      "55",
+      "A4o",
+      "44",
+      "A3o",
+      "33",
+      "A2o",
+      "22"
+    ],
+    "red": [
+      "K6s",
+      "K5s",
+      "K4s",
+      "K3s",
+      "K2s",
+      "Q6s",
+      "Q5s",
+      "Q4s",
+      "Q3s",
+      "Q2s",
+      "J7s",
+      "J6s",
+      "J5s",
+      "J4s",
+      "J3s",
+      "J2s",
+      "T7s",
+      "T6s",
+      "T5s",
+      "T4s",
+      "T3s",
+      "T2s",
+      "97s",
+      "96s",
+      "95s",
+      "94s",
+      "93s",
+      "92s",
+      "K8o",
+      "Q8o",
+      "J8o",
+      "T8o",
+      "98o",
+      "86s",
+      "85s",
+      "84s",
+      "83s",
+      "82s",
+      "K7o",
+      "Q7o",
+      "J7o",
+      "T7o",
+      "97o",
+      "75s",
+      "74s",
+      "73s",
+      "72s",
+      "K6o",
+      "65s",
+      "64s",
+      "63s",
+      "62s",
+      "K5o",
+      "54s",
+      "53s",
+      "52s",
+      "K4o",
+      "43s",
+      "42s",
+      "K3o",
+      "32s",
+      "K2o"
+    ],
+    "lime": [
+      "QJo",
+      "KTo",
+      "QTo",
+      "JTo",
+      "K9o",
+      "Q9o",
+      "J9o",
+      "T9o"
+    ],
+    "light-green": [
+      "T5s",
+      "T4s",
+      "T3s",
+      "T2s",
+      "95s",
+      "94s",
+      "93s",
+      "92s",
+      "K8o",
+      "Q8o",
+      "J8o",
+      "T8o",
+      "98o",
+      "84s",
+      "83s",
+      "82s",
+      "K7o",
+      "Q7o",
+      "J7o",
+      "T7o",
+      "97o",
+      "87o",
+      "74s",
+      "73s",
+      "72s",
+      "K6o",
+      "Q6o",
+      "J6o",
+      "T6o",
+      "96o",
+      "86o",
+      "76o",
+      "63s",
+      "62s",
+      "K5o",
+      "Q5o",
+      "75o",
+      "65o",
+      "64o",
+      "54o",
+      "53o"
+    ],
+    "deep-purple": [
+      "Q6o",
+      "J6o",
+      "T6o",
+      "96o",
+      "86o",
+      "76o",
+      "Q5o",
+      "J5o",
+      "T5o",
+      "95o",
+      "85o",
+      "75o",
+      "65o",
+      "Q4o",
+      "J4o",
+      "T4o",
+      "94o",
+      "84o",
+      "74o",
+      "64o",
+      "54o",
+      "Q3o",
+      "J3o",
+      "T3o",
+      "93o",
+      "83o",
+      "73o",
+      "63o",
+      "53o",
+      "43o",
+      "Q2o",
+      "J2o",
+      "T2o",
+      "92o",
+      "82o",
+      "72o",
+      "62o",
+      "52o",
+      "42o",
+      "32o"
+    ]
+  },
+  "multi_color_count": 45,
+  "color_legend": {
+    "amber": "Limp call raise + call all in8% (102 combos)",
+    "red": "limp/call vs raise (<3.5x)20% (264 combos)",
+    "lime": "Openraise/call vs <3x 3 bet, Fold to shove6% (84 combos)",
+    "brown": "All in9% (120 combos)",
+    "pink": "Openraise/call vs reshove12% (160 combos)",
+    "light-green": "Openraise/fold14% (188 combos)",
+    "deep-purple": "limp/fold31% (408 combos)"
+  }
+}

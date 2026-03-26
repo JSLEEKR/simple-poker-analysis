@@ -1,0 +1,9 @@
+{
+  "color_legend": {
+    "brown": "Reshove All in16% (214 combos)",
+    "teal": "Call vs 2x raise (otherwise fold)7% (90 combos)",
+    "pink": "3bet (3x) / broke6% (80 combos)",
+    "light-green": "Call vs <2.5x raise52% (684 combos)",
+    "deep-orange": "Bluff 3bet3% (42 combos)"
+  }
+}
